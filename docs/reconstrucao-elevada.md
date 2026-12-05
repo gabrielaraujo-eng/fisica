@@ -25,3 +25,7 @@ A primeira entrega elevada deve conter auditoria registrada, taxonomia geral, ca
 ## Estado honesto
 
 A plataforma está em reconstrução. O catálogo geral é uma arquitetura executável e o piloto de eletromagnetismo é o primeiro módulo editorial. Os registros ainda não devem ser marcados como academicamente validados sem revisão humana efetiva.
+
+## Decisão arquitetural incorporada — fonte única de dados
+
+A implementação adota `data/*.json` como fonte canônica do acervo. O módulo `src/content.js` é somente um loader assíncrono e não pode conter uma cópia dos registros. A aplicação aguarda o carregamento desses arquivos antes de renderizar qualquer rota. Isso preserva a separação entre dados e interface e mantém o deploy estático compatível com GitHub Pages em `/fisica/`.

@@ -1,4 +1,7 @@
-import { CONTENT } from './content.js';
+import { loadContent } from './content.js';
+
+let CONTENT = {};
+
 
 const $ = (s, root=document) => root.querySelector(s);
 const main = $('#main');
@@ -30,4 +33,16 @@ function record(id) { const r=allRecords().find(x=>x.id===id); if(!r) return she
 function drawLab(){ const canvas=$('#lab-canvas'); if(!canvas)return; const ctx=canvas.getContext('2d'), q1=$('#q1'),q2=$('#q2'),sep=$('#sep'); const render=()=>{const w=canvas.width,h=canvas.height,s=Number(sep.value),a=Number(q1.value),b=Number(q2.value); $('#q1v').textContent=`${a>=0?'+':''}${a} nC`;$('#q2v').textContent=`${b>=0?'+':''}${b} nC`;$('#sepv').textContent=`${s} cm`;ctx.fillStyle='#17262b';ctx.fillRect(0,0,w,h);const c1={x:w/2-s*22,y:h/2},c2={x:w/2+s*22,y:h/2};ctx.strokeStyle='rgba(207,218,199,.13)';ctx.lineWidth=1;for(let x=20;x<w;x+=40){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,h);ctx.stroke()}for(let y=20;y<h;y+=40){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke()}for(let y=30;y<h;y+=36)for(let x=30;x<w;x+=36){let ex=0,ey=0;for(const c of [{...c1,q:a},{...c2,q:b}]){let dx=x-c.x,dy=y-c.y,d=Math.max(18,Math.hypot(dx,dy)),f=c.q/(d*d);ex+=f*dx/d;ey+=f*dy/d}let m=Math.hypot(ex,ey);if(m<.001)continue;let l=Math.min(15,5+m*250);ctx.strokeStyle=`rgba(229,198,115,${Math.min(.85,.2+m*600)})`;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+ex/m*l,y+ey/m*l);ctx.stroke()}for(const c of [{...c1,q:a},{...c2,q:b}]){ctx.beginPath();ctx.arc(c.x,c.y,Math.max(8,Math.abs(c.q)*2.2),0,Math.PI*2);ctx.fillStyle=c.q>=0?'#c7462e':'#4aa6a2';ctx.fill();ctx.fillStyle='#fffdf7';ctx.font='bold 16px system-ui';ctx.textAlign='center';ctx.fillText(c.q>=0?'+':'−',c.x,c.y+6)} };[q1,q2,sep].forEach(x=>x.addEventListener('input',render));render();}
 
 function render(){const hash=location.hash.replace(/^#\/?/,'')||'';let page=hash==='atlas'?atlas():hash==='areas'?areas():hash==='timeline'?timeline():hash==='network'?network():hash==='lab'?lab():hash==='sources'?sources():hash.startsWith('record/')?record(hash.slice(7)):home();main.innerHTML=page;window.scrollTo(0,0); if(hash==='atlas'){const input=$('#search'),filter=$('#filter'),grid=$('#record-grid');const update=()=>{const q=input.value.toLowerCase(),f=filter.value;grid.innerHTML=allRecords().filter(r=>(f==='all'||r.type===f)&&`${r.title||r.name} ${r.summary||r.description||r.contributionSummary||r.plainText||''}`.toLowerCase().includes(q)).map(recordCard).join('')||'<div class="empty">Nenhum registro encontrado no recorte atual.</div>'};input.addEventListener('input',update);filter.addEventListener('change',update)} if(hash==='lab')drawLab(); if(hash==='network')$('#network-focus')?.addEventListener('click',()=>document.querySelector('.network-wrap').classList.toggle('focus'))}
-window.addEventListener('hashchange',render);$('.nav-toggle').addEventListener('click',()=>$('.main-nav').classList.toggle('open'));render();
+window.addEventListener('hashchange',render);$('.nav-toggle').addEventListener('click',()=>$('.main-nav').classList.toggle('open'));
+
+async function boot(){
+  try {
+    CONTENT = await loadContent();
+    render();
+  } catch (error) {
+    console.error(error);
+    main.innerHTML = '<div class="page"><p class="eyebrow">Erro de carregamento</p><h1 class="section-title">O acervo não pôde ser carregado.</h1><p class="lede">Verifique se os arquivos JSON em <code>data/</code> estão disponíveis no mesmo deploy.</p></div>';
+  }
+}
+
+boot();

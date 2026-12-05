@@ -11,6 +11,7 @@
 
 ## Núcleo editorial do eletromagnetismo — em evolução
 
+- [x] Remover a duplicação de dados: `data/*.json` é a fonte canônica e `src/content.js` apenas carrega os arquivos em runtime.
 - [ ] Extrair busca, timeline, grafo, catálogo e laboratório para módulos independentes em `src/modules/`.
 - [ ] Expandir o conjunto de conceitos, teorias, descobertas, aplicações e instrumentos do eletromagnetismo.
 - [ ] Aprofundar a página de Maxwell com contexto histórico, distinção entre formulação histórica e forma moderna, derivação orientada, conexões e referências.
@@ -26,3 +27,4 @@
 - [ ] Implementar carregamento progressivo e indexação quando o volume do acervo exigir.
 - [ ] Estabelecer revisão humana e workflow editorial antes de estados `verificado` e `publicado`.
 - [ ] Validar produção em `/fisica/`, mobile, acessibilidade, desempenho, links e integridade dos dados.
+- [ ] Manter qualquer transformação futura de dados como geração explícita e reproduzível, sem cópia concorrente versionada.

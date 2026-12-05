@@ -61,3 +61,11 @@ A primeira versão é tratada como fundação técnica e não como produto concl
 ### D-008 — Auditoria antes da reconstrução
 
 A auditoria de 5 de dezembro de 2026 registra que o catálogo inicial, a timeline, o grafo e o laboratório são provas de arquitetura, não módulos completos. A nova rodada deve elevar a home, separar módulos, aprofundar páginas de entidades, tornar relações navegáveis e testar o caminho `/fisica/` em produção.
+
+### D-009 — JSON como única fonte canônica de dados
+
+Os arquivos versionados em `data/*.json` são a única fonte canônica do acervo científico. `src/content.js` não mantém cópias nem registros editoriais: ele apenas carrega os JSON em runtime com caminhos relativos, preservando compatibilidade com GitHub Pages em `/fisica/`. Qualquer transformação futura deverá ser gerada explicitamente, ser reproduzível e não criar uma fonte concorrente versionada.
+
+## Atualização de implementação — 5 de dezembro de 2026
+
+A decisão D-009 foi aplicada: o loader assíncrono foi implementado e o boot da aplicação aguarda o carregamento antes de renderizar rotas. Permanecem abertas a modularização de `src/app.js`, a expansão dos modelos científicos e a evolução dos módulos de timeline, rede, busca e laboratório.

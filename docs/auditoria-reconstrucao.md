@@ -48,3 +48,9 @@ A interface deverá ser modular, acessível e responsiva. Dados científicos per
 ## 8. Critério de honestidade
 
 A nova versão será considerada uma **fundação elevada e um primeiro módulo profundo**, não uma enciclopédia integral. O projeto só deve declarar avanço de módulo quando houver conteúdo suficiente, relações navegáveis, fontes visíveis, interação funcional e limitações documentadas.
+
+## 9. Correção aplicada após a auditoria — fonte única de dados
+
+Foi identificada uma duplicação entre `data/*.json` e `src/content.js`. Essa duplicação criava risco de divergência, dificultava revisão e contrariava a separação entre conteúdo e interface. A correção aplicada substituiu o conteúdo embutido por um loader assíncrono: `src/content.js` agora lê exclusivamente os sete JSON canônicos em `data/`, enquanto `src/app.js` aguarda `loadContent()` antes de renderizar.
+
+A solução mantém a compatibilidade com hospedagem estática porque usa `fetch()` e URLs relativas derivadas do próprio módulo. Os JSON foram validados por parsing e o JavaScript foi validado com `node --check`. A modularização completa de `app.js` continua como próximo trabalho estrutural.
