@@ -1,4 +1,118 @@
 export const CONTENT = {
+  "areas": [
+    {
+      "id": "classical-mechanics",
+      "name": "Mecânica clássica",
+      "summary": "Movimento, forças, energia, momento, gravitação e sistemas dinâmicos.",
+      "period": "clássica",
+      "status": "estrutura"
+    },
+    {
+      "id": "analytical-mechanics",
+      "name": "Mecânica analítica",
+      "summary": "Formulações lagrangiana e hamiltoniana para sistemas físicos.",
+      "period": "clássica",
+      "status": "estrutura"
+    },
+    {
+      "id": "fluids",
+      "name": "Mecânica dos fluidos",
+      "summary": "Escoamentos, pressão, viscosidade, turbulência e transporte.",
+      "period": "clássica",
+      "status": "estrutura"
+    },
+    {
+      "id": "thermodynamics",
+      "name": "Termodinâmica e física estatística",
+      "summary": "Calor, energia, entropia, equilíbrio e comportamento coletivo.",
+      "period": "clássica",
+      "status": "estrutura"
+    },
+    {
+      "id": "electromagnetism",
+      "name": "Eletromagnetismo",
+      "summary": "Carga, campos, circuitos, magnetismo, indução e ondas.",
+      "period": "clássica",
+      "status": "piloto"
+    },
+    {
+      "id": "optics",
+      "name": "Óptica e fotônica",
+      "summary": "Luz, reflexão, refração, interferência, difração e lasers.",
+      "period": "clássica/moderna",
+      "status": "estrutura"
+    },
+    {
+      "id": "relativity",
+      "name": "Relatividade",
+      "summary": "Espaço-tempo, gravitação, causalidade e geometria relativística.",
+      "period": "moderna",
+      "status": "estrutura"
+    },
+    {
+      "id": "quantum",
+      "name": "Mecânica quântica",
+      "summary": "Quantização, estados, observáveis, medição e sistemas quânticos.",
+      "period": "moderna",
+      "status": "estrutura"
+    },
+    {
+      "id": "atomic-molecular",
+      "name": "Física atômica e molecular",
+      "summary": "Estrutura da matéria, espectros e interação radiação-matéria.",
+      "period": "moderna",
+      "status": "estrutura"
+    },
+    {
+      "id": "nuclear",
+      "name": "Física nuclear",
+      "summary": "Núcleos, radioatividade, reações, fissão e fusão.",
+      "period": "moderna",
+      "status": "estrutura"
+    },
+    {
+      "id": "particles",
+      "name": "Física de partículas",
+      "summary": "Partículas elementares, interações fundamentais e Modelo Padrão.",
+      "period": "contemporânea",
+      "status": "estrutura"
+    },
+    {
+      "id": "condensed-matter",
+      "name": "Matéria condensada",
+      "summary": "Sólidos, materiais quânticos, magnetismo e supercondutividade.",
+      "period": "moderna/contemporânea",
+      "status": "estrutura"
+    },
+    {
+      "id": "astrophysics-cosmology",
+      "name": "Astrofísica e cosmologia",
+      "summary": "Estrelas, galáxias, universo em expansão e estruturas cósmicas.",
+      "period": "contemporânea",
+      "status": "estrutura"
+    },
+    {
+      "id": "plasma",
+      "name": "Física de plasmas",
+      "summary": "Gases ionizados, campos coletivos e fenômenos espaciais e tecnológicos.",
+      "period": "transversal",
+      "status": "estrutura"
+    },
+    {
+      "id": "computational",
+      "name": "Física computacional",
+      "summary": "Modelagem numérica, simulação, dados e métodos computacionais.",
+      "period": "transversal",
+      "status": "estrutura"
+    },
+    {
+      "id": "applied",
+      "name": "Física aplicada e experimental",
+      "summary": "Instrumentação, materiais, medicina, ambiente e tecnologias.",
+      "period": "transversal",
+      "status": "estrutura"
+    }
+  ],
   "scientists": [
     {
       "birth": "1777-08",
@@ -176,13 +290,22 @@ export const CONTENT = {
       ],
       "id": "equation-faraday-induction-candidate",
       "latex": "\\mathcal{E} = -\\frac{d\\Phi_B}{dt}",
-      "notes": "Registro candidato para o piloto. Ainda é necessário decidir a forma integral ou diferencial da apresentação, definir convenções, variáveis, unidades e condições de validade.",
+      "plainText": "A força eletromotriz induzida é o negativo da taxa de variação do fluxo magnético.",
+      "variables": [
+        "𝓔 — força eletromotriz (V)",
+        "ΦB — fluxo magnético (Wb)",
+        "t — tempo (s)"
+      ],
+      "assumptions": "Forma concentrada para um circuito idealizado; a apresentação completa deve distinguir formulação integral e diferencial.",
+      "validity": "Fenômenos de indução eletromagnética descritos pela eletrodinâmica clássica.",
+      "limitations": "O sinal e a convenção de orientação dependem da escolha de normal e sentido do circuito.",
+      "interpretation": "A indução se opõe à variação do fluxo que a produz.",
       "sourceIds": [
         "src-aps-faraday-1821-1831",
         "src-faraday-researches-1914"
       ],
-      "status": "revisao_matematica_pendente",
-      "title": "Lei de Faraday–Lenz — forma diferencial candidata",
+      "status": "em_revisao_matematica",
+      "title": "Lei de Faraday–Lenz",
       "type": "Equation"
     },
     {
@@ -194,14 +317,27 @@ export const CONTENT = {
         "scientist-maxwell"
       ],
       "id": "equation-maxwell-system-candidate",
-      "latex": "\\nabla \\cdot \\mathbf{E},\\; \\nabla \\cdot \\mathbf{B},\\; \\nabla \\times \\mathbf{E},\\; \\nabla \\times \\mathbf{B}",
-      "notes": "O campo latex é deliberadamente um marcador estrutural, não uma formulação completa. A redação final deve apresentar as quatro equações, fontes, unidades, hipóteses e a diferença entre formulações históricas e modernas.",
+      "latex": "\\nabla\\cdot\\mathbf{E}=\\frac{\\rho}{\\varepsilon_0}\\quad;\\quad \\nabla\\cdot\\mathbf{B}=0\\quad;\\quad \\nabla\\times\\mathbf{E}=-\\frac{\\partial\\mathbf{B}}{\\partial t}\\quad;\\quad \\nabla\\times\\mathbf{B}=\\mu_0\\mathbf{J}+\\mu_0\\varepsilon_0\\frac{\\partial\\mathbf{E}}{\\partial t}",
+      "plainText": "Fluxo elétrico ligado à carga; ausência de monopólos magnéticos; indução elétrica; campo magnético produzido por corrente e campo elétrico variável.",
+      "variables": [
+        "E — campo elétrico (N/C)",
+        "B — campo magnético (T)",
+        "ρ — densidade de carga (C/m³)",
+        "J — densidade de corrente (A/m²)",
+        "ε₀ — permissividade do vácuo",
+        "μ₀ — permeabilidade do vácuo"
+      ],
+      "assumptions": "Representação diferencial moderna no vácuo, em unidades SI, com campos suficientemente regulares para os operadores usados.",
+      "validity": "Eletrodinâmica clássica; materiais e meios macroscópicos exigem relações constitutivas adicionais.",
+      "limitations": "A forma moderna não é uma transcrição literal da organização histórica de Maxwell. Não descreve efeitos quânticos nem toda a resposta microscópica da matéria.",
+      "interpretation": "O sistema conecta fontes de campo, indução, conservação de carga e propagação eletromagnética.",
       "sourceIds": [
         "src-maxwell-treatise-1873",
-        "src-iop-maxwell-equations"
+        "src-iop-maxwell-equations",
+        "src-nist-constants"
       ],
-      "status": "revisao_matematica_pendente",
-      "title": "Equações de Maxwell — sistema em representação moderna",
+      "status": "em_revisao_matematica",
+      "title": "Equações de Maxwell — representação moderna",
       "type": "Equation"
     }
   ],

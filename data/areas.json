@@ -1,0 +1,18 @@
+[
+  {"id":"classical-mechanics","name":"Mecânica clássica","summary":"Movimento, forças, energia, momento, gravitação e sistemas dinâmicos.","period":"clássica","status":"estrutura"},
+  {"id":"analytical-mechanics","name":"Mecânica analítica","summary":"Formulações lagrangiana e hamiltoniana para sistemas físicos.","period":"clássica","status":"estrutura"},
+  {"id":"fluids","name":"Mecânica dos fluidos","summary":"Escoamentos, pressão, viscosidade, turbulência e transporte.","period":"clássica","status":"estrutura"},
+  {"id":"thermodynamics","name":"Termodinâmica e física estatística","summary":"Calor, energia, entropia, equilíbrio e comportamento coletivo.","period":"clássica","status":"estrutura"},
+  {"id":"electromagnetism","name":"Eletromagnetismo","summary":"Carga, campos, circuitos, magnetismo, indução e ondas.","period":"clássica","status":"piloto"},
+  {"id":"optics","name":"Óptica e fotônica","summary":"Luz, reflexão, refração, interferência, difração e lasers.","period":"clássica/moderna","status":"estrutura"},
+  {"id":"relativity","name":"Relatividade","summary":"Espaço-tempo, gravitação, causalidade e geometria relativística.","period":"moderna","status":"estrutura"},
+  {"id":"quantum","name":"Mecânica quântica","summary":"Quantização, estados, observáveis, medição e sistemas quânticos.","period":"moderna","status":"estrutura"},
+  {"id":"atomic-molecular","name":"Física atômica e molecular","summary":"Estrutura da matéria, espectros e interação radiação-matéria.","period":"moderna","status":"estrutura"},
+  {"id":"nuclear","name":"Física nuclear","summary":"Núcleos, radioatividade, reações, fissão e fusão.","period":"moderna","status":"estrutura"},
+  {"id":"particles","name":"Física de partículas","summary":"Partículas elementares, interações fundamentais e Modelo Padrão.","period":"contemporânea","status":"estrutura"},
+  {"id":"condensed-matter","name":"Matéria condensada","summary":"Sólidos, materiais quânticos, magnetismo e supercondutividade.","period":"moderna/contemporânea","status":"estrutura"},
+  {"id":"astrophysics-cosmology","name":"Astrofísica e cosmologia","summary":"Estrelas, galáxias, universo em expansão e estruturas cósmicas.","period":"contemporânea","status":"estrutura"},
+  {"id":"plasma","name":"Física de plasmas","summary":"Gases ionizados, campos coletivos e fenômenos espaciais e tecnológicos.","period":"transversal","status":"estrutura"},
+  {"id":"computational","name":"Física computacional","summary":"Modelagem numérica, simulação, dados e métodos computacionais.","period":"transversal","status":"estrutura"},
+  {"id":"applied","name":"Física aplicada e experimental","summary":"Instrumentação, materiais, medicina, ambiente e tecnologias.","period":"transversal","status":"estrutura"}
+]

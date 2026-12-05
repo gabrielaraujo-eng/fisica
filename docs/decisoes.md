@@ -52,3 +52,12 @@ Obras primárias serão usadas para textos e formulações históricas; fontes i
 ## Próxima sessão
 
 Revisar matematicamente as equações candidatas, ampliar as fontes por entidade e iniciar a estrutura do protótipo estático em HTML, CSS e JavaScript usando os JSON como dados separados da interface.
+
+
+### D-007 — Elevar a entrega para uma plataforma científica de grande escala
+
+A primeira versão é tratada como fundação técnica e não como produto concluído. A plataforma inteira passa a ser o objeto de desenvolvimento, com o eletromagnetismo como primeiro módulo editorial profundo. A taxonomia geral, os modelos de entidades e o workflow de fontes serão implementados antes da expansão de volume.
+
+### D-008 — Auditoria antes da reconstrução
+
+A auditoria de 5 de dezembro de 2026 registra que o catálogo inicial, a timeline, o grafo e o laboratório são provas de arquitetura, não módulos completos. A nova rodada deve elevar a home, separar módulos, aprofundar páginas de entidades, tornar relações navegáveis e testar o caminho `/fisica/` em produção.

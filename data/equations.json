@@ -1,40 +1,34 @@
 [
   {
-    "areaIds": [
-      "electromagnetism",
-      "induction"
-    ],
-    "associatedScientistIds": [
-      "scientist-faraday"
-    ],
-    "id": "equation-faraday-induction-candidate",
-    "latex": "\\mathcal{E} = -\\frac{d\\Phi_B}{dt}",
-    "notes": "Registro candidato para o piloto. Ainda é necessário decidir a forma integral ou diferencial da apresentação, definir convenções, variáveis, unidades e condições de validade.",
-    "sourceIds": [
-      "src-aps-faraday-1821-1831",
-      "src-faraday-researches-1914"
-    ],
-    "status": "revisao_matematica_pendente",
-    "title": "Lei de Faraday–Lenz — forma diferencial candidata",
-    "type": "Equation"
+    "areaIds":["electromagnetism","induction"],
+    "associatedScientistIds":["scientist-faraday"],
+    "id":"equation-faraday-induction-candidate",
+    "latex":"\\mathcal{E} = -\\frac{d\\Phi_B}{dt}",
+    "plainText":"A força eletromotriz induzida é o negativo da taxa de variação do fluxo magnético.",
+    "variables":["𝓔 — força eletromotriz (V)","ΦB — fluxo magnético (Wb)","t — tempo (s)"],
+    "assumptions":"Forma concentrada para um circuito idealizado; a apresentação completa deve distinguir formulação integral e diferencial.",
+    "validity":"Fenômenos de indução eletromagnética descritos pela eletrodinâmica clássica.",
+    "limitations":"O sinal e a convenção de orientação dependem da escolha de normal e sentido do circuito.",
+    "interpretation":"A indução se opõe à variação do fluxo que a produz.",
+    "sourceIds":["src-aps-faraday-1821-1831","src-faraday-researches-1914"],
+    "status":"em_revisao_matematica",
+    "title":"Lei de Faraday–Lenz",
+    "type":"Equation"
   },
   {
-    "areaIds": [
-      "electromagnetism",
-      "electromagnetic-waves"
-    ],
-    "associatedScientistIds": [
-      "scientist-maxwell"
-    ],
-    "id": "equation-maxwell-system-candidate",
-    "latex": "\\nabla \\cdot \\mathbf{E},\\; \\nabla \\cdot \\mathbf{B},\\; \\nabla \\times \\mathbf{E},\\; \\nabla \\times \\mathbf{B}",
-    "notes": "O campo latex é deliberadamente um marcador estrutural, não uma formulação completa. A redação final deve apresentar as quatro equações, fontes, unidades, hipóteses e a diferença entre formulações históricas e modernas.",
-    "sourceIds": [
-      "src-maxwell-treatise-1873",
-      "src-iop-maxwell-equations"
-    ],
-    "status": "revisao_matematica_pendente",
-    "title": "Equações de Maxwell — sistema em representação moderna",
-    "type": "Equation"
+    "areaIds":["electromagnetism","electromagnetic-waves"],
+    "associatedScientistIds":["scientist-maxwell"],
+    "id":"equation-maxwell-system-candidate",
+    "latex":"\\nabla\\cdot\\mathbf{E}=\\frac{\\rho}{\\varepsilon_0}\\quad;\\quad \\nabla\\cdot\\mathbf{B}=0\\quad;\\quad \\nabla\\times\\mathbf{E}=-\\frac{\\partial\\mathbf{B}}{\\partial t}\\quad;\\quad \\nabla\\times\\mathbf{B}=\\mu_0\\mathbf{J}+\\mu_0\\varepsilon_0\\frac{\\partial\\mathbf{E}}{\\partial t}",
+    "plainText":"Fluxo elétrico ligado à carga; ausência de monopólos magnéticos; indução elétrica; campo magnético produzido por corrente e campo elétrico variável.",
+    "variables":["E — campo elétrico (N/C)","B — campo magnético (T)","ρ — densidade de carga (C/m³)","J — densidade de corrente (A/m²)","ε₀ — permissividade do vácuo","μ₀ — permeabilidade do vácuo"],
+    "assumptions":"Representação diferencial moderna no vácuo, em unidades SI, com campos suficientemente regulares para os operadores usados.",
+    "validity":"Eletrodinâmica clássica; materiais e meios macroscópicos exigem relações constitutivas adicionais.",
+    "limitations":"A forma moderna não é uma transcrição literal da organização histórica de Maxwell. Não descreve efeitos quânticos nem toda a resposta microscópica da matéria.",
+    "interpretation":"O sistema conecta fontes de campo, indução, conservação de carga e propagação eletromagnética.",
+    "sourceIds":["src-maxwell-treatise-1873","src-iop-maxwell-equations","src-nist-constants"],
+    "status":"em_revisao_matematica",
+    "title":"Equações de Maxwell — representação moderna",
+    "type":"Equation"
   }
 ]

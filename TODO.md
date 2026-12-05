@@ -1,29 +1,28 @@
-# Entregas do projeto
+# Entregas e evolução da Plataforma Científica
 
-## Fundação da plataforma e rastreabilidade — concluído nesta entrega
+## Reconstrução elevada — concluído nesta rodada
 
-- [x] Estruturar o repositório para uma plataforma expansível, sem concentrar a aplicação em um único arquivo.
-- [x] Preservar o briefing original, o plano mestre, as decisões e o modelo de dados em `docs/`.
-- [x] Separar os registros científicos em `data/`, com identificadores, fontes e estados editoriais.
-- [x] Criar uma navegação editorial para história, conhecimento, relações, laboratório e fontes.
-- [x] Criar uma base visual própria, responsiva e acessível, evitando estética de painel administrativo.
+- [x] Auditar a primeira versão e registrar limites técnicos, científicos e visuais em `docs/auditoria-reconstrucao.md`.
+- [x] Preservar briefing, plano, decisões, fontes e modelo de dados no repositório.
+- [x] Criar taxonomia executável para áreas de toda a Física em `data/areas.json`.
+- [x] Corrigir o registro das equações de Maxwell com as quatro expressões modernas, variáveis, hipóteses, validade e limitações explícitas.
+- [x] Acrescentar o documento de direção elevada em `docs/reconstrucao-elevada.md`.
+- [x] Ampliar a navegação com o catálogo geral de áreas e aprofundar a página de equações.
 
-## Primeiro módulo profundo — em implementação
+## Núcleo editorial do eletromagnetismo — em evolução
 
-- [ ] Transformar os registros do piloto em fichas navegáveis de cientistas, eventos, equações e experimentos.
-- [ ] Implementar busca por título, resumo, nome, tipo e termos relacionados.
-- [ ] Implementar linha do tempo explorável com qualificadores de data e contexto.
-- [ ] Implementar mapa de conexões com filtros, foco e painel de detalhes.
-- [ ] Implementar laboratório de campo elétrico e superposição com modelo, controles, unidades e limitações.
-- [ ] Integrar referências visíveis e estado de revisão em cada conteúdo.
+- [ ] Extrair busca, timeline, grafo, catálogo e laboratório para módulos independentes em `src/modules/`.
+- [ ] Expandir o conjunto de conceitos, teorias, descobertas, aplicações e instrumentos do eletromagnetismo.
+- [ ] Aprofundar a página de Maxwell com contexto histórico, distinção entre formulação histórica e forma moderna, derivação orientada, conexões e referências.
+- [ ] Tornar o grafo interativo com seleção de nós, filtros por relação, destaque de caminhos e painel de detalhes.
+- [ ] Transformar a timeline em escala navegável por século, década, ano e tipo de acontecimento.
+- [ ] Adicionar gráficos e resultados numéricos aos laboratórios, sempre com modelo e limitações documentados.
 
-## Plataforma inteira — roadmap de produto
+## Plataforma inteira — expansão progressiva
 
-- [ ] Expandir a taxonomia para todas as áreas e subáreas previstas no briefing.
-- [ ] Criar modelos próprios para descobertas, teorias, aplicações, fronteiras e matemática de apoio.
-- [ ] Adicionar carregamento progressivo, indexação e paginação para milhares de registros.
-- [ ] Criar trilhas históricas, por área, por cientista, por equação e por pré-requisito.
-- [ ] Adicionar novas simulações somente com modelo físico identificável e limitações documentadas.
-- [ ] Estabelecer revisão humana e workflow editorial antes de marcar conteúdo como verificado/publicado.
-- [ ] Ampliar fontes e registrar licenças de imagens, diagramas e modelos.
-- [ ] Validar acessibilidade, desempenho, integridade de dados, links e publicação.
+- [ ] Criar modelos de dados para conceitos, teorias, descobertas, aplicações, instituições, instrumentos e questões em aberto.
+- [ ] Ampliar a história para diferentes civilizações, períodos e tradições científicas com fontes adequadas.
+- [ ] Desenvolver bibliotecas de equações das grandes áreas sem fórmulas isoladas ou páginas vazias.
+- [ ] Implementar carregamento progressivo e indexação quando o volume do acervo exigir.
+- [ ] Estabelecer revisão humana e workflow editorial antes de estados `verificado` e `publicado`.
+- [ ] Validar produção em `/fisica/`, mobile, acessibilidade, desempenho, links e integridade dos dados.
