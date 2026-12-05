@@ -1,0 +1,40 @@
+[
+  {
+    "areaIds": [
+      "electromagnetism",
+      "induction"
+    ],
+    "associatedScientistIds": [
+      "scientist-faraday"
+    ],
+    "id": "equation-faraday-induction-candidate",
+    "latex": "\\mathcal{E} = -\\frac{d\\Phi_B}{dt}",
+    "notes": "Registro candidato para o piloto. Ainda é necessário decidir a forma integral ou diferencial da apresentação, definir convenções, variáveis, unidades e condições de validade.",
+    "sourceIds": [
+      "src-aps-faraday-1821-1831",
+      "src-faraday-researches-1914"
+    ],
+    "status": "revisao_matematica_pendente",
+    "title": "Lei de Faraday–Lenz — forma diferencial candidata",
+    "type": "Equation"
+  },
+  {
+    "areaIds": [
+      "electromagnetism",
+      "electromagnetic-waves"
+    ],
+    "associatedScientistIds": [
+      "scientist-maxwell"
+    ],
+    "id": "equation-maxwell-system-candidate",
+    "latex": "\\nabla \\cdot \\mathbf{E},\\; \\nabla \\cdot \\mathbf{B},\\; \\nabla \\times \\mathbf{E},\\; \\nabla \\times \\mathbf{B}",
+    "notes": "O campo latex é deliberadamente um marcador estrutural, não uma formulação completa. A redação final deve apresentar as quatro equações, fontes, unidades, hipóteses e a diferença entre formulações históricas e modernas.",
+    "sourceIds": [
+      "src-maxwell-treatise-1873",
+      "src-iop-maxwell-equations"
+    ],
+    "status": "revisao_matematica_pendente",
+    "title": "Equações de Maxwell — sistema em representação moderna",
+    "type": "Equation"
+  }
+]

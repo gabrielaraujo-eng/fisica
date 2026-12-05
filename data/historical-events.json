@@ -1,0 +1,107 @@
+[
+  {
+    "areaIds": [
+      "electromagnetism",
+      "magnetostatics"
+    ],
+    "datePrecision": "day_reported_by_secondary_source",
+    "dateStart": "1820-04-21",
+    "dateType": "experiment_observation",
+    "description": "Durante uma demonstração, uma corrente elétrica foi associada à deflexão de uma agulha de bússola próxima. O resultado foi publicado por Oersted em julho de 1820.",
+    "id": "event-oersted-current-compass-1820",
+    "notes": "A narrativa sobre o grau de acaso da observação requer tratamento historiográfico cuidadoso.",
+    "participantIds": [
+      "scientist-oersted"
+    ],
+    "sourceIds": [
+      "src-aps-oersted-1820"
+    ],
+    "status": "em_pesquisa",
+    "title": "Oersted observa a relação entre corrente elétrica e magnetismo",
+    "type": "HistoricalEvent"
+  },
+  {
+    "areaIds": [
+      "electromagnetism",
+      "applications"
+    ],
+    "datePrecision": "day_reported_by_secondary_source",
+    "dateStart": "1821-09-03",
+    "dateType": "experiment",
+    "description": "Experimentos de Faraday culminaram na rotação eletromagnética, princípio associado ao desenvolvimento do motor elétrico.",
+    "id": "event-faraday-rotation-1821",
+    "participantIds": [
+      "scientist-faraday"
+    ],
+    "sourceIds": [
+      "src-aps-faraday-1821-1831"
+    ],
+    "status": "em_pesquisa",
+    "title": "Rotação eletromagnética de Faraday",
+    "type": "HistoricalEvent"
+  },
+  {
+    "areaIds": [
+      "electromagnetism",
+      "induction"
+    ],
+    "datePrecision": "day_reported_by_secondary_source",
+    "dateStart": "1831-08-29",
+    "dateType": "experiment",
+    "description": "Faraday observou uma corrente transitória em um circuito associado a uma bobina conectada a uma pilha, usando um anel de ferro com bobinas de cobre.",
+    "id": "event-faraday-induction-1831",
+    "notes": "A descrição matemática e a reconstrução experimental serão detalhadas em registro próprio.",
+    "participantIds": [
+      "scientist-faraday"
+    ],
+    "sourceIds": [
+      "src-aps-faraday-1821-1831",
+      "src-faraday-researches-1914"
+    ],
+    "status": "em_pesquisa",
+    "title": "Experimentos de indução eletromagnética de Faraday",
+    "type": "HistoricalEvent"
+  },
+  {
+    "areaIds": [
+      "electromagnetism",
+      "physics-mathematics"
+    ],
+    "datePrecision": "year",
+    "dateStart": "1873",
+    "dateType": "publication",
+    "description": "Publicação da obra de Maxwell sobre eletricidade e magnetismo, usada como fonte histórica para a formulação e organização da teoria eletromagnética.",
+    "id": "event-maxwell-treatise-1873",
+    "participantIds": [
+      "scientist-maxwell"
+    ],
+    "sourceIds": [
+      "src-maxwell-treatise-1873"
+    ],
+    "status": "em_pesquisa",
+    "title": "Publicação de A Treatise on Electricity and Magnetism",
+    "type": "HistoricalEvent"
+  },
+  {
+    "areaIds": [
+      "electromagnetism",
+      "electromagnetic-waves"
+    ],
+    "datePrecision": "year_approximate_from_secondary_context",
+    "dateStart": "1888",
+    "dateType": "experimental_research",
+    "description": "Pesquisas de Hertz forneceram evidências experimentais relacionadas à existência e propagação de ondas eletromagnéticas previstas pela teoria de Maxwell.",
+    "id": "event-hertz-electric-waves-1888",
+    "notes": "A cronologia fina deve distinguir data de experimento, publicação original e edição traduzida consultada.",
+    "participantIds": [
+      "scientist-hertz"
+    ],
+    "sourceIds": [
+      "src-hertz-electric-waves-1893",
+      "src-iop-maxwell-equations"
+    ],
+    "status": "em_pesquisa",
+    "title": "Pesquisas de Hertz sobre ondas elétricas",
+    "type": "HistoricalEvent"
+  }
+]

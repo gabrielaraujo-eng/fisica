@@ -1,0 +1,54 @@
+# Registro operacional
+
+## Estado atual
+
+- **Etapa:** Fase 1 — pesquisa e planejamento científico.
+- **Contexto recebido:** briefing completo arquivado em `00_Contexto/briefing-original.txt`.
+- **Plano mestre:** criado em `01_Planejamento/plano-mestre.md`.
+- **Taxonomia inicial:** criada para o piloto de eletromagnetismo.
+- **Modelo de dados:** especificado conceitualmente para entidades e conexões.
+- **Recorte de produto:** definido para o primeiro protótipo navegável.
+- **Matriz de fontes:** criada com fontes primárias digitalizadas, APS, IOP, CERN Courier e NIST.
+- **Dados estruturados:** criados registros iniciais de fontes, eventos, cientistas, equações, experimentos e conexões em JSON.
+- **Implementação:** ainda não iniciada.
+- **Pesquisa externa:** primeira rodada concluída; seleção detalhada por conteúdo ainda pendente.
+- **Validação científica humana:** ainda não realizada.
+
+## Decisões registradas
+
+### D-001 — Preservar o briefing original
+
+O texto enviado será mantido sem reescrita como documento-fonte do projeto. Sínteses e decisões ficarão em arquivos separados para preservar rastreabilidade.
+
+### D-002 — Trabalhar por fases
+
+A plataforma será desenvolvida progressivamente. O primeiro recorte é um núcleo de eletromagnetismo e suas conexões, por exercitar os principais tipos de conteúdo sem tentar representar toda a Física de uma só vez.
+
+### D-003 — Separar conteúdo, dados e interface
+
+A arquitetura deverá permitir adicionar e revisar conteúdos sem reprogramar a interface a cada novo registro.
+
+### D-004 — GitHub como repositório e publicação
+
+O código-fonte será hospedado no GitHub e a publicação web terá como destino preferencial o GitHub Pages. A solução deverá priorizar uma arquitetura estática; qualquer backend futuro deverá ser justificado por uma necessidade concreta.
+
+### D-005 — Stack inicial simples
+
+A implementação inicial usará HTML, CSS e JavaScript, sem TypeScript. Dependências serão adotadas apenas quando houver uma necessidade técnica clara e documentada.
+
+### D-006 — Hierarquia de fontes
+
+Obras primárias serão usadas para textos e formulações históricas; fontes institucionais serão usadas para contexto e explicação; NIST/CODATA será a referência prioritária para constantes, unidades e incertezas. Afirmações importantes deverão ser trianguladas quando possível.
+
+## Pendências
+
+- Definir o nome provisório da plataforma.
+- Completar a seleção de fontes por entidade e por afirmação.
+- Escolher a primeira equação e a primeira simulação a implementar.
+- Definir identidade visual inicial.
+- Definir a estrutura final do repositório GitHub.
+- Avaliar necessidade de backend além do GitHub Pages.
+
+## Próxima sessão
+
+Revisar matematicamente as equações candidatas, ampliar as fontes por entidade e iniciar a estrutura do protótipo estático em HTML, CSS e JavaScript usando os JSON como dados separados da interface.

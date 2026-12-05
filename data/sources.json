@@ -1,0 +1,80 @@
+[
+  {
+    "author": "James Clerk Maxwell",
+    "id": "src-maxwell-treatise-1873",
+    "notes": "Obra histórica digitalizada; consultar a formulação original e distinguir sua apresentação da notação vetorial moderna.",
+    "status": "selected",
+    "title": "A Treatise on Electricity and Magnetism",
+    "type": "primary_or_historical",
+    "url": "https://archive.org/details/electricandmagne01maxwrich",
+    "year": 1873
+  },
+  {
+    "author": "Michael Faraday",
+    "id": "src-faraday-researches-1914",
+    "notes": "Edição pública posterior com seleção das pesquisas de Faraday; não substituir automaticamente a consulta às séries originais.",
+    "status": "selected",
+    "title": "Experimental Researches in Electricity",
+    "type": "historical_edition",
+    "url": "https://archive.org/details/experimentalrese00faraiala",
+    "year": 1914
+  },
+  {
+    "author": "Heinrich Hertz",
+    "id": "src-hertz-electric-waves-1893",
+    "notes": "Edição inglesa das pesquisas de Hertz sobre a propagação da ação elétrica.",
+    "status": "selected",
+    "title": "Electric Waves",
+    "type": "historical_edition",
+    "url": "https://archive.org/details/electricwavesbe00jonegoog",
+    "year": 1893
+  },
+  {
+    "author": "American Physical Society",
+    "id": "src-aps-oersted-1820",
+    "notes": "Contexto institucional sobre a observação e publicação de Oersted.",
+    "status": "selected",
+    "title": "July 1820: Oersted & Electromagnetism",
+    "type": "institutional_secondary",
+    "url": "https://www.aps.org/apsnews/2008/07/1820-oersted-electromagnetism",
+    "year": 2008
+  },
+  {
+    "author": "American Physical Society",
+    "id": "src-aps-faraday-1821-1831",
+    "notes": "Contexto sobre rotação eletromagnética, indução e experimentos de Faraday.",
+    "status": "selected",
+    "title": "September 4, 1821 and August 29, 1831: Faraday and Electromagnetism",
+    "type": "institutional_secondary",
+    "url": "https://www.aps.org/apsnews/2001/08/faraday-electromagnetism",
+    "year": 2001
+  },
+  {
+    "author": "Institute of Physics",
+    "id": "src-iop-maxwell-equations",
+    "notes": "Explicação didática da cadeia Oersted–Ampère–Faraday–Maxwell–Hertz e das aplicações.",
+    "status": "selected",
+    "title": "Maxwell’s equations",
+    "type": "institutional_secondary",
+    "url": "https://www.iop.org/explore-physics/big-ideas-physics/maxwells-equations"
+  },
+  {
+    "author": "National Institute of Standards and Technology",
+    "id": "src-nist-constants",
+    "notes": "Referência para constantes, unidades, incertezas e valores recomendados pelo CODATA.",
+    "status": "selected",
+    "title": "NIST Reference on Constants, Units and Uncertainty",
+    "type": "metrology_reference",
+    "url": "https://physics.nist.gov/cuu/Constants/index.html"
+  },
+  {
+    "author": "CERN Courier",
+    "id": "src-cern-faraday-maxwell",
+    "notes": "Contexto histórico e alerta contra narrativas excessivamente centradas em poucos indivíduos.",
+    "status": "selected",
+    "title": "Faraday, Maxwell, and the Electromagnetic Field",
+    "type": "institutional_secondary",
+    "url": "https://cerncourier.com/a/faraday-maxwell-and-the-electromagnetic-field-how-two-men-revolutionized-physics/",
+    "year": 2014
+  }
+]

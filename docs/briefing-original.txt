@@ -1,0 +1,1806 @@
+Pequeno e minha pomba o baguio e pra ser gigante PROJETO: PLATAFORMA CIENTÍFICA — ENCICLOPÉDIA INTERATIVA DA FÍSICA
+
+ESPECIFICAÇÃO GERAL, DIRETRIZES CIENTÍFICAS, ARQUITETURA, DESIGN E DESENVOLVIMENTO
+
+Você será responsável por planejar, estruturar e desenvolver uma plataforma digital de conhecimento científico dedicada à Física.
+
+Este não é um projeto de site escolar, blog, apresentação, trabalho acadêmico simples ou enciclopédia superficial.
+
+O objetivo é construir uma plataforma científica extremamente completa, sofisticada, interativa, visualmente excepcional e intelectualmente rigorosa, capaz de apresentar a evolução da Física, seus fundamentos, suas teorias, seus cientistas, suas equações, seus experimentos, suas aplicações e as relações entre todos esses conhecimentos.
+
+A plataforma deverá funcionar como uma combinação de:
+
+- Enciclopédia científica.
+- Museu digital interativo.
+- Biblioteca de conhecimento.
+- Linha do tempo histórica.
+- Mapa de relações científicas.
+- Laboratório virtual.
+- Plataforma de aprendizagem.
+- Acervo de experimentos.
+- Repositório de equações e demonstrações.
+- Portal de pesquisa e exploração científica.
+
+O projeto deverá ter identidade própria, arquitetura bem planejada e possibilidade de expansão durante muitos anos.
+
+A prioridade absoluta é a qualidade. Não quero um projeto que apenas pareça completo. Quero um projeto que seja realmente profundo, organizado, funcional e cientificamente confiável.
+
+---
+
+PARTE 1 — VISÃO E OBJETIVO CENTRAL
+
+1.1. O que estamos construindo
+
+Uma plataforma que permita explorar praticamente todo o conhecimento relacionado à Física, desde suas origens históricas até os desenvolvimentos científicos mais recentes.
+
+O visitante deverá conseguir começar pelas primeiras explicações sobre a natureza, compreender a evolução do pensamento científico, conhecer os grandes cientistas, estudar as teorias, explorar as equações matemáticas, realizar experiências virtuais e entender como uma descoberta influenciou outras áreas do conhecimento.
+
+O projeto não deve ser organizado apenas por datas ou por matérias escolares.
+
+Ele deverá representar a Física como um grande sistema de conhecimentos interligados.
+
+Exemplo:
+
+Um visitante encontra as equações de Maxwell.
+
+A partir delas, consegue explorar:
+
+- O contexto histórico em que foram desenvolvidas.
+- Os trabalhos anteriores de Faraday, Ampère, Gauss e outros pesquisadores.
+- As contribuições de James Clerk Maxwell.
+- A unificação da eletricidade e do magnetismo.
+- A relação com a óptica.
+- A previsão de ondas eletromagnéticas.
+- Os experimentos de Heinrich Hertz.
+- O desenvolvimento da teoria eletromagnética.
+- A relação entre eletromagnetismo e relatividade especial.
+- As aplicações na engenharia elétrica.
+- As telecomunicações.
+- As tecnologias contemporâneas relacionadas.
+
+Cada uma dessas conexões deve levar a conteúdos próprios, aprofundados e contextualizados.
+
+O visitante nunca deverá ficar limitado a uma sequência linear de páginas.
+
+1.2. Público
+
+A plataforma deverá atender diferentes níveis de conhecimento:
+
+1. Curiosos sem formação em Física.
+2. Estudantes do ensino fundamental e médio.
+3. Estudantes que estão se preparando para vestibulares.
+4. Estudantes universitários.
+5. Professores e educadores.
+6. Entusiastas de ciência.
+7. Pessoas interessadas em matemática e pesquisa científica.
+8. Pessoas que desejam aprofundar conhecimentos em áreas específicas.
+
+O conteúdo deverá ser acessível sem ser superficial.
+
+Não simplifique incorretamente conceitos complexos apenas para facilitar a leitura.
+
+Quando necessário, apresente explicações em diferentes níveis de profundidade.
+
+Por exemplo:
+
+- Introdução intuitiva.
+- Explicação conceitual.
+- Desenvolvimento matemático.
+- Tratamento avançado.
+- Referências e leituras complementares.
+
+---
+
+PARTE 2 — ARQUITETURA CIENTÍFICA
+
+2.1. História completa da Física
+
+A história da Física deverá ser um dos pilares centrais.
+
+Não quero apenas uma lista de acontecimentos famosos.
+
+Quero uma reconstrução histórica organizada, contextualizada e conectada, contemplando diferentes civilizações, tradições científicas, pesquisadores e transformações do pensamento humano.
+
+A organização inicial deverá contemplar:
+
+A. Origens e pensamento natural
+
+- Civilizações da Mesopotâmia.
+- Egito Antigo.
+- Índia Antiga.
+- China Antiga.
+- Grécia Antiga.
+- Filosofia natural.
+- Primeiras explicações sobre matéria.
+- Conceitos antigos de movimento.
+- Astronomia antiga.
+- Geometria e medição.
+- Primeiras concepções sobre luz e som.
+- Atomismo antigo.
+- Desenvolvimento dos primeiros instrumentos científicos.
+
+B. Física medieval
+
+- Preservação e desenvolvimento do conhecimento antigo.
+- Contribuições científicas do mundo islâmico.
+- Óptica medieval.
+- Estudos sobre movimento.
+- Desenvolvimento da astronomia.
+- Instrumentos de observação.
+- Trabalhos de estudiosos europeus, asiáticos e do Oriente Médio.
+- Desenvolvimento da matemática aplicada à natureza.
+
+C. Revolução Científica
+
+- Nicolau Copérnico.
+- Tycho Brahe.
+- Johannes Kepler.
+- Galileu Galilei.
+- René Descartes.
+- Christiaan Huygens.
+- Isaac Newton.
+- Desenvolvimento do método experimental.
+- Mecânica clássica.
+- Gravitação universal.
+- Consolidação da matemática na descrição dos fenômenos naturais.
+
+D. Desenvolvimento da Física Clássica
+
+- Mecânica.
+- Gravitação.
+- Óptica.
+- Acústica.
+- Termometria.
+- Calorimetria.
+- Termodinâmica.
+- Eletricidade.
+- Magnetismo.
+- Eletromagnetismo.
+- Ondulatória.
+- Mecânica dos fluidos.
+- Desenvolvimento da física matemática.
+- Física estatística.
+
+E. Física Moderna
+
+A Física Moderna deverá ser tratada como uma grande transformação conceitual e matemática.
+
+Utilize aproximadamente 1900 como marco didático de referência, sem afirmar que houve uma mudança oficial e instantânea.
+
+Conteúdos fundamentais:
+
+- Radiação de corpo negro.
+- Max Planck.
+- Efeito fotoelétrico.
+- Albert Einstein.
+- Relatividade especial.
+- Relatividade geral.
+- Modelo atômico de Bohr.
+- Dualidade onda-partícula.
+- Hipótese de de Broglie.
+- Mecânica matricial.
+- Mecânica ondulatória.
+- Werner Heisenberg.
+- Erwin Schrödinger.
+- Princípio da incerteza.
+- Interpretações da mecânica quântica.
+- Física nuclear.
+- Radioatividade.
+- Fissão e fusão nuclear.
+- Desenvolvimento da física atômica e molecular.
+
+F. Física Contemporânea
+
+A Física Contemporânea deverá ser apresentada como uma continuidade histórica e científica da Física Moderna.
+
+Não invente uma data universal de separação.
+
+Utilize marcos didáticos, como o período posterior à Segunda Guerra Mundial e o desenvolvimento científico da segunda metade do século XX, deixando claro que os períodos se sobrepõem.
+
+Conteúdos:
+
+- Física de partículas.
+- Modelo Padrão.
+- Quarks.
+- Léptons.
+- Bósons.
+- Interações fundamentais.
+- Cromodinâmica quântica.
+- Teorias de campo.
+- Física de altas energias.
+- Cosmologia moderna.
+- Expansão do universo.
+- Radiação cósmica de fundo.
+- Matéria escura.
+- Energia escura.
+- Buracos negros.
+- Ondas gravitacionais.
+- Astrofísica moderna.
+- Física de neutrinos.
+- Matéria condensada.
+- Supercondutividade.
+- Física de materiais.
+- Física de plasmas.
+- Informação quântica.
+- Computação quântica.
+- Tecnologias quânticas.
+- Pesquisas experimentais contemporâneas.
+
+Também devem existir conteúdos sobre problemas ainda não resolvidos.
+
+Exemplos:
+
+- Natureza da matéria escura.
+- Natureza da energia escura.
+- Gravidade quântica.
+- Assimetria entre matéria e antimatéria.
+- Unificação das interações fundamentais.
+- Questões sobre a origem e evolução do universo.
+
+Deixe sempre claro o que é conhecimento estabelecido, hipótese, modelo teórico ou questão em aberto.
+
+---
+
+PARTE 3 — MAPA COMPLETO DAS ÁREAS DA FÍSICA
+
+A plataforma não pode se limitar às áreas mais populares.
+
+É necessário construir um catálogo hierárquico que contemple áreas, subáreas, especializações e suas relações.
+
+A lista abaixo é uma estrutura inicial, não um limite.
+
+3.1. Mecânica clássica
+
+- Cinemática.
+- Dinâmica.
+- Estática.
+- Leis de Newton.
+- Trabalho e energia.
+- Quantidade de movimento.
+- Colisões.
+- Movimento circular.
+- Gravitação.
+- Mecânica lagrangiana.
+- Mecânica hamiltoniana.
+- Corpos rígidos.
+- Oscilações.
+- Sistemas acoplados.
+- Movimento orbital.
+- Sistemas não lineares.
+- Caos clássico.
+
+3.2. Mecânica dos fluidos
+
+- Hidrostática.
+- Hidrodinâmica.
+- Equação de continuidade.
+- Equação de Bernoulli.
+- Viscosidade.
+- Pressão.
+- Escoamento laminar.
+- Escoamento turbulento.
+- Equações de Navier-Stokes.
+- Aerodinâmica.
+- Ondas em fluidos.
+- Fenômenos de transporte.
+
+3.3. Termodinâmica e física estatística
+
+- Temperatura.
+- Calor.
+- Energia interna.
+- Trabalho termodinâmico.
+- Primeira lei.
+- Segunda lei.
+- Terceira lei.
+- Entropia.
+- Máquinas térmicas.
+- Ciclo de Carnot.
+- Gases ideais.
+- Gases reais.
+- Distribuições estatísticas.
+- Mecânica estatística.
+- Transições de fase.
+- Termodinâmica de sistemas complexos.
+
+3.4. Eletromagnetismo
+
+- Carga elétrica.
+- Campo elétrico.
+- Potencial elétrico.
+- Lei de Coulomb.
+- Lei de Gauss.
+- Corrente elétrica.
+- Circuitos.
+- Resistência.
+- Capacitância.
+- Magnetismo.
+- Campo magnético.
+- Indução eletromagnética.
+- Lei de Faraday.
+- Lei de Ampère.
+- Equações de Maxwell.
+- Ondas eletromagnéticas.
+- Eletrodinâmica.
+- Antenas.
+- Radiação eletromagnética.
+
+3.5. Óptica
+
+- Óptica geométrica.
+- Reflexão.
+- Refração.
+- Espelhos.
+- Lentes.
+- Instrumentos ópticos.
+- Óptica física.
+- Interferência.
+- Difração.
+- Polarização.
+- Dispersão.
+- Lasers.
+- Óptica não linear.
+- Fotônica.
+
+3.6. Ondulatória e acústica
+
+- Ondas mecânicas.
+- Ondas eletromagnéticas.
+- Frequência.
+- Comprimento de onda.
+- Amplitude.
+- Velocidade de propagação.
+- Superposição.
+- Ressonância.
+- Interferência.
+- Efeito Doppler.
+- Ondas estacionárias.
+- Som.
+- Acústica arquitetônica.
+- Ultrassom.
+- Vibrações.
+
+3.7. Relatividade
+
+- Relatividade especial.
+- Postulados de Einstein.
+- Espaço-tempo.
+- Transformações de Lorentz.
+- Dilatação temporal.
+- Contração espacial.
+- Energia relativística.
+- Equivalência massa-energia.
+- Relatividade geral.
+- Curvatura do espaço-tempo.
+- Equações de campo de Einstein.
+- Ondas gravitacionais.
+- Buracos negros.
+- Lentes gravitacionais.
+- Cosmologia relativística.
+
+3.8. Mecânica quântica
+
+- Quantização.
+- Função de onda.
+- Equação de Schrödinger.
+- Operadores.
+- Observáveis.
+- Valores esperados.
+- Princípio da incerteza.
+- Spin.
+- Momento angular.
+- Sistemas quânticos.
+- Tunelamento.
+- Oscilador harmônico.
+- Átomo de hidrogênio.
+- Emaranhamento.
+- Decoerência.
+- Medição quântica.
+- Interpretações da mecânica quântica.
+
+3.9. Física atômica e molecular
+
+- Estrutura atômica.
+- Modelos atômicos.
+- Espectroscopia.
+- Níveis de energia.
+- Orbitais.
+- Ligações e interações moleculares.
+- Transições eletrônicas.
+- Interação entre radiação e matéria.
+
+3.10. Física nuclear
+
+- Estrutura do núcleo.
+- Prótons e nêutrons.
+- Radioatividade.
+- Decaimento nuclear.
+- Meia-vida.
+- Fissão.
+- Fusão.
+- Energia de ligação.
+- Reações nucleares.
+- Física de reatores.
+- Física nuclear experimental.
+
+3.11. Física de partículas
+
+- Partículas elementares.
+- Quarks.
+- Léptons.
+- Bósons.
+- Interações fundamentais.
+- Modelo Padrão.
+- Higgs.
+- Antimatéria.
+- Neutrinos.
+- Aceleradores.
+- Detectores.
+- Física além do Modelo Padrão.
+
+3.12. Matéria condensada e estado sólido
+
+- Estrutura cristalina.
+- Redes cristalinas.
+- Bandas de energia.
+- Semicondutores.
+- Condutores.
+- Isolantes.
+- Supercondutividade.
+- Magnetismo.
+- Materiais quânticos.
+- Nanofísica.
+- Propriedades eletrônicas e térmicas.
+
+3.13. Astrofísica e cosmologia
+
+- Formação estelar.
+- Evolução das estrelas.
+- Supernovas.
+- Estrelas de nêutrons.
+- Buracos negros.
+- Galáxias.
+- Aglomerados.
+- Meio interestelar.
+- Cosmologia.
+- Big Bang.
+- Expansão do universo.
+- Radiação cósmica de fundo.
+- Matéria escura.
+- Energia escura.
+- Estrutura em larga escala.
+
+3.14. Outras áreas e especializações
+
+Incluir também:
+
+- Física de plasmas.
+- Física computacional.
+- Física matemática.
+- Física experimental.
+- Física aplicada.
+- Física médica.
+- Geofísica.
+- Biofísica.
+- Física ambiental.
+- Física de materiais.
+- Física de superfícies.
+- Física de baixas temperaturas.
+- Física de altas energias.
+- Física de sistemas complexos.
+- Física não linear.
+- Física de polímeros.
+- Física de partículas astrofísicas.
+- Física espacial.
+- Metrologia e instrumentação.
+
+A arquitetura deverá permitir adicionar novas especialidades sem reconstruir toda a plataforma.
+
+---
+
+PARTE 4 — CIENTISTAS E HISTÓRIA DAS CONTRIBUIÇÕES
+
+Criar um catálogo amplo de cientistas, pesquisadores, matemáticos e estudiosos que contribuíram para a Física.
+
+Não limitar o catálogo a uma lista de celebridades científicas.
+
+Contemplar:
+
+- Pesquisadores antigos.
+- Cientistas medievais.
+- Cientistas da Revolução Científica.
+- Pesquisadores dos séculos XVIII e XIX.
+- Pesquisadores do século XX.
+- Pesquisadores contemporâneos.
+
+Incluir contribuições de diferentes civilizações, regiões e tradições científicas.
+
+Cada cientista deverá possuir uma página individual com:
+
+1. Nome.
+2. Nome completo quando documentado.
+3. Data de nascimento e falecimento, quando aplicável.
+4. Local de origem.
+5. Contexto histórico.
+6. Formação e trajetória.
+7. Principais trabalhos.
+8. Contribuições para a Física.
+9. Teorias e equações relacionadas.
+10. Experimentos associados.
+11. Colaborações científicas.
+12. Influências intelectuais.
+13. Pesquisadores influenciados.
+14. Reconhecimentos e prêmios relevantes.
+15. Referências bibliográficas.
+
+Não atribuir uma descoberta complexa a uma única pessoa quando houve contribuições coletivas.
+
+Diferenciar:
+
+- Descoberta.
+- Formulação.
+- Desenvolvimento.
+- Demonstração experimental.
+- Aperfeiçoamento.
+- Divulgação.
+
+Dar visibilidade adequada a pesquisadores frequentemente esquecidos nas narrativas tradicionais.
+
+---
+
+PARTE 5 — EQUAÇÕES, LEIS E DEMONSTRAÇÕES
+
+Este deverá ser um dos módulos mais importantes da plataforma.
+
+Não quero uma biblioteca que apenas apresente fórmulas isoladas.
+
+Quero uma estrutura matemática completa, que explique de onde vêm as equações, o que representam e como se relacionam.
+
+5.1. Catálogo de equações
+
+Cada equação deverá conter:
+
+- Nome.
+- Autor ou pesquisadores associados.
+- Data ou período de desenvolvimento.
+- Área da Física.
+- Contexto histórico.
+- Formulação matemática.
+- Significado físico.
+- Definição de cada variável.
+- Unidades no Sistema Internacional.
+- Hipóteses e condições de validade.
+- Limitações.
+- Interpretação física.
+- Exemplos de aplicação.
+- Relação com outras equações.
+- Referências.
+
+5.2. Demonstrações matemáticas
+
+Quando aplicável, apresentar:
+
+- Desenvolvimento passo a passo.
+- Hipóteses iniciais.
+- Princípios utilizados.
+- Transformações matemáticas.
+- Justificativa de cada etapa.
+- Resultado final.
+- Interpretação física.
+
+Não inventar demonstrações.
+
+Se uma derivação for extensa ou depender de matemática avançada, informar os pré-requisitos.
+
+5.3. Biblioteca matemática
+
+Incluir também uma estrutura de apoio para:
+
+- Álgebra.
+- Geometria.
+- Trigonometria.
+- Cálculo diferencial.
+- Cálculo integral.
+- Equações diferenciais.
+- Álgebra linear.
+- Vetores.
+- Matrizes.
+- Cálculo vetorial.
+- Análise complexa.
+- Probabilidade.
+- Estatística.
+- Métodos numéricos.
+- Equações diferenciais parciais.
+- Tensores.
+
+A plataforma deverá mostrar quando uma ferramenta matemática é utilizada em determinada teoria física.
+
+5.4. Exemplos de equações importantes
+
+Construir um catálogo abrangente, incluindo, entre outras:
+
+- Leis de Newton.
+- Lei da gravitação universal.
+- Equações de Maxwell.
+- Equação de onda.
+- Equação de Bernoulli.
+- Equações da termodinâmica.
+- Equação de Schrödinger.
+- Relações de de Broglie.
+- Princípio da incerteza.
+- Transformações de Lorentz.
+- Equação de Einstein.
+- Equações de Friedmann.
+- Equações de Navier-Stokes.
+- Equações da relatividade geral.
+- Equações relacionadas ao Modelo Padrão.
+
+A lista não é exaustiva.
+
+---
+
+PARTE 6 — MAPA DE CONEXÕES CIENTÍFICAS
+
+Este módulo deverá ser uma das grandes características da plataforma.
+
+Quero um sistema de navegação por relações científicas.
+
+Cada descoberta, teoria, equação, cientista, experimento ou aplicação poderá estar relacionada a vários outros elementos.
+
+6.1. Tipos de conexão
+
+Criar categorias distintas:
+
+Influência histórica:
+Um trabalho influenciou diretamente o desenvolvimento de outro.
+
+Desenvolvimento teórico:
+Uma teoria ampliou, reformulou ou aperfeiçoou uma teoria anterior.
+
+Confirmação experimental:
+Um experimento forneceu evidências para uma previsão ou teoria.
+
+Previsão teórica:
+Uma teoria previu um fenômeno posteriormente investigado.
+
+Contradição ou revisão:
+Um resultado experimental ou desenvolvimento posterior mostrou limites de um modelo anterior.
+
+Aplicação tecnológica:
+Uma descoberta contribuiu para o desenvolvimento de determinada tecnologia.
+
+Fundamentação matemática:
+Uma teoria utiliza ferramentas ou estruturas matemáticas desenvolvidas em outro contexto.
+
+Relação conceitual:
+Dois assuntos compartilham princípios físicos, mesmo sem influência histórica direta.
+
+6.2. Exemplo: rede do eletromagnetismo
+
+Utilizar as equações de Maxwell como exemplo de estruturação.
+
+Conectar:
+
+- Lei de Coulomb.
+- Trabalhos de Gauss.
+- Estudos de Ampère.
+- Experimentos e descobertas de Faraday.
+- Formulação de Maxwell.
+- Ondas eletromagnéticas.
+- Experimentos de Hertz.
+- Desenvolvimento da radiocomunicação.
+- Relação entre eletromagnetismo e relatividade.
+- Eletrodinâmica clássica.
+- Aplicações tecnológicas modernas.
+
+Cada conexão deve apresentar a natureza da relação e uma explicação histórica ou científica.
+
+Não criar conexões apenas para preencher o mapa.
+
+6.3. Visualização
+
+Desenvolver um mapa interativo com:
+
+- Nós.
+- Conexões.
+- Categorias visuais.
+- Zoom.
+- Navegação.
+- Filtros.
+- Pesquisa.
+- Destaque de caminhos.
+- Painel de detalhes.
+- Navegação entre elementos relacionados.
+
+O visitante deverá conseguir partir de uma equação e encontrar cientistas, experimentos, teorias e aplicações relacionadas.
+
+O mapa deverá funcionar mesmo com milhares de elementos.
+
+Planejar técnicas de visualização e carregamento progressivo para evitar que o sistema fique lento ou ilegível.
+
+---
+
+PARTE 7 — LINHA DO TEMPO INTERATIVA
+
+A linha do tempo deverá ser uma experiência central da plataforma.
+
+Não criar apenas uma lista vertical de datas.
+
+7.1. Organização
+
+Permitir visualizar:
+
+- Grandes períodos históricos.
+- Séculos.
+- Décadas.
+- Anos.
+- Eventos individuais.
+- Períodos de desenvolvimento de teorias.
+- Pesquisadores ativos em determinados períodos.
+- Experimentos.
+- Publicações.
+- Descobertas.
+- Aplicações tecnológicas.
+
+7.2. Interações
+
+O visitante deverá conseguir:
+
+- Avançar e retroceder no tempo.
+- Aproximar e afastar.
+- Filtrar por área.
+- Filtrar por cientista.
+- Filtrar por tipo de acontecimento.
+- Visualizar acontecimentos simultâneos.
+- Comparar desenvolvimentos de diferentes regiões.
+- Abrir fichas completas.
+- Seguir conexões históricas.
+- Ir diretamente a uma data.
+
+7.3. Precisão histórica
+
+Diferenciar claramente:
+
+- Data de realização de um experimento.
+- Data de publicação.
+- Data de formulação de uma teoria.
+- Data de apresentação de um trabalho.
+- Período aproximado de desenvolvimento.
+
+Quando não houver uma data precisa, utilizar intervalos ou qualificadores como "aproximadamente".
+
+Não fabricar precisão histórica.
+
+---
+
+PARTE 8 — EXPERIMENTOS E LABORATÓRIOS VIRTUAIS
+
+Quero que o visitante não apenas leia sobre Física, mas consiga experimentar os fenômenos.
+
+Criar um ambiente de laboratório virtual.
+
+8.1. Experimentos clássicos
+
+Incluir, progressivamente:
+
+- Pêndulo simples.
+- Queda livre.
+- Movimento de projéteis.
+- Plano inclinado.
+- Colisões.
+- Conservação de energia.
+- Osciladores.
+- Movimento harmônico simples.
+- Máquina de Atwood.
+- Experimentos de pressão.
+- Princípio de Pascal.
+- Empuxo.
+- Experimento de Torricelli.
+- Ondas em cordas.
+- Interferência.
+- Difração.
+- Experimento de Young.
+- Refração.
+- Reflexão.
+- Dispersão da luz.
+- Circuitos elétricos.
+- Campo elétrico.
+- Campo magnético.
+- Indução eletromagnética.
+- Experimentos de óptica.
+- Radioatividade em modelos didáticos.
+- Experimentos relacionados à física atômica.
+- Experimento de Franck-Hertz.
+- Efeito fotoelétrico.
+- Interferência de partículas em simulações quânticas.
+
+A lista é inicial e deverá ser ampliada.
+
+8.2. Funcionamento das simulações
+
+Cada simulação deverá possuir:
+
+- Interface própria.
+- Controles.
+- Variáveis ajustáveis.
+- Representação visual.
+- Resultados numéricos.
+- Gráficos quando apropriado.
+- Explicação do fenômeno.
+- Equações utilizadas.
+- Unidades de medida.
+- Interpretação dos resultados.
+- Limitações do modelo.
+
+Exemplo:
+
+No pêndulo simples, permitir modificar o comprimento e a gravidade e observar as mudanças no período.
+
+No experimento de Young, permitir modificar parâmetros relevantes e visualizar o padrão de interferência.
+
+No eletromagnetismo, permitir explorar campos e fenômenos de indução.
+
+8.3. Rigor das simulações
+
+As experiências deverão ser baseadas em modelos físicos identificáveis.
+
+Não utilizar animações decorativas fingindo representar uma simulação científica.
+
+Deixar explícitas as aproximações e idealizações utilizadas.
+
+Diferenciar experimentos históricos reais de simulações computacionais educativas.
+
+---
+
+PARTE 9 — APLICAÇÕES DA FÍSICA
+
+Mostrar como o conhecimento científico se conecta ao mundo real.
+
+Criar um módulo dedicado às aplicações da Física em:
+
+- Engenharia.
+- Medicina.
+- Telecomunicações.
+- Eletrônica.
+- Energia.
+- Transporte.
+- Aviação.
+- Exploração espacial.
+- Computação.
+- Materiais.
+- Indústria.
+- Construção civil.
+- Meteorologia.
+- Sensoriamento.
+- Instrumentação.
+- Tecnologias ópticas.
+- Tecnologias nucleares.
+- Tecnologias quânticas.
+
+Cada aplicação deverá explicar:
+
+- Qual princípio físico está envolvido.
+- Quais descobertas permitiram seu desenvolvimento.
+- Quais equações são utilizadas.
+- Quais cientistas e pesquisadores contribuíram.
+- Como a tecnologia funciona.
+- Quais são suas limitações.
+
+Mostrar as relações entre ciência fundamental, desenvolvimento tecnológico e aplicações práticas.
+
+---
+
+PARTE 10 — FRONTEIRAS DO CONHECIMENTO
+
+A plataforma também deverá apresentar aquilo que a Física ainda não conseguiu explicar completamente.
+
+Criar uma área de pesquisa e questões em aberto.
+
+Exemplos:
+
+- O que constitui a matéria escura?
+- O que é a energia escura?
+- Como construir uma teoria consistente de gravidade quântica?
+- Como explicar completamente a assimetria entre matéria e antimatéria?
+- Existem partículas ou interações ainda não descobertas?
+- Quais são os limites dos modelos atuais de cosmologia?
+- Como compreender completamente determinados fenômenos quânticos?
+- Quais são os problemas atuais da física de muitos corpos?
+
+Cada tema deverá distinguir:
+
+- O que já sabemos.
+- O que foi observado.
+- O que é previsto por modelos.
+- O que é hipótese.
+- O que ainda está sendo investigado.
+- Quais experimentos estão tentando responder à questão.
+
+Não apresentar especulações como fatos estabelecidos.
+
+Quando possível, mostrar as pesquisas e instituições envolvidas, com fontes e datas atualizadas.
+
+---
+
+PARTE 11 — PERFIL COMPLETO DOS CONTEÚDOS
+
+Cada tipo de conteúdo deverá possuir um modelo próprio.
+
+11.1. Página de descoberta
+
+- Nome.
+- Data.
+- Contexto.
+- Descrição.
+- Cientistas envolvidos.
+- Teoria associada.
+- Equações.
+- Experimentos.
+- Influências anteriores.
+- Consequências.
+- Aplicações.
+- Conexões.
+- Referências.
+
+11.2. Página de teoria
+
+- Nome.
+- Origem histórica.
+- Fundamentos.
+- Postulados.
+- Formulação matemática.
+- Equações.
+- Interpretação física.
+- Evidências experimentais.
+- Limites de validade.
+- Desenvolvimentos posteriores.
+- Aplicações.
+- Referências.
+
+11.3. Página de experimento
+
+- Nome.
+- Pesquisadores.
+- Data.
+- Contexto.
+- Objetivo.
+- Princípio físico.
+- Descrição histórica.
+- Método experimental.
+- Resultados.
+- Interpretação.
+- Importância.
+- Simulação virtual.
+- Referências.
+
+11.4. Página de cientista
+
+Utilizar o modelo detalhado definido anteriormente.
+
+11.5. Página de conceito
+
+- Definição.
+- Explicação intuitiva.
+- Explicação científica.
+- Formulação matemática.
+- Exemplos.
+- Unidades.
+- Aplicações.
+- Conceitos relacionados.
+- Pré-requisitos.
+- Referências.
+
+11.6. Página de equação
+
+Utilizar o catálogo matemático descrito anteriormente.
+
+Todos esses modelos devem possuir uma identidade visual consistente, mas adequada ao tipo de conteúdo.
+
+---
+
+PARTE 12 — PESQUISA, FONTES E CONFIABILIDADE
+
+Esta é uma das partes mais importantes de todo o projeto.
+
+A plataforma não poderá depender de informações inventadas, conteúdo genérico produzido sem verificação ou afirmações sem fundamentação.
+
+12.1. Fontes prioritárias
+
+Priorizar:
+
+- Artigos científicos originais.
+- Publicações acadêmicas.
+- Livros universitários reconhecidos.
+- Instituições científicas.
+- Universidades.
+- Sociedades científicas.
+- Arquivos históricos.
+- Museus científicos.
+- Documentos originais.
+- Bases de dados científicas confiáveis.
+
+Exemplos de instituições e recursos para pesquisa:
+
+- CERN.
+- NASA.
+- ESA.
+- NIST.
+- APS.
+- AIP.
+- Royal Society.
+- MIT.
+- Stanford.
+- Universidade de Cambridge.
+- Universidade de Oxford.
+- arXiv, observando a natureza dos manuscritos.
+- Nobel Prize.
+- Encyclopaedia Britannica, como apoio contextual.
+- Wolfram MathWorld, como apoio matemático.
+- Project Gutenberg, para obras históricas em domínio público.
+
+Não limitar a pesquisa a essas instituições.
+
+12.2. Referências
+
+Cada conteúdo factual deverá apresentar fontes apropriadas.
+
+Quando possível, incluir:
+
+- Autor.
+- Título.
+- Ano.
+- Instituição ou periódico.
+- DOI.
+- URL.
+- Data de acesso para fontes online.
+
+Distinguir fontes primárias e secundárias.
+
+Não criar referências fictícias.
+
+Não inventar DOI, publicação, título de artigo ou URL.
+
+Se uma afirmação não puder ser verificada, sinalizar isso e não apresentá-la como fato confirmado.
+
+12.3. Atualização
+
+A Física é um campo em desenvolvimento.
+
+Criar uma estrutura que permita atualizar:
+
+- Descobertas.
+- Pesquisas.
+- Resultados experimentais.
+- Questões em aberto.
+- Referências.
+- Conteúdos contemporâneos.
+
+Registrar a data da última revisão de cada conteúdo.
+
+12.4. Integridade científica
+
+Não:
+
+- Confundir hipótese com teoria estabelecida.
+- Confundir teoria científica com opinião.
+- Apresentar modelos como verdades absolutas.
+- Ignorar limitações experimentais.
+- Atribuir descobertas coletivas a uma pessoa sem contexto.
+- Tratar correlação como causalidade.
+- Misturar cronologia com influência direta.
+- Omitir controvérsias históricas relevantes.
+- Simplificar incorretamente equações.
+
+Quando houver divergência historiográfica ou científica, apresentar as diferentes interpretações com contexto.
+
+---
+
+PARTE 13 — IDENTIDADE VISUAL E DIREÇÃO DE DESIGN
+
+O design é tão importante quanto o conteúdo.
+
+Não quero um site que pareça um template escolar, um painel administrativo genérico ou uma página feita automaticamente por inteligência artificial.
+
+Quero uma plataforma com identidade visual própria e acabamento de produto profissional.
+
+13.1. Conceito visual
+
+A identidade deverá transmitir:
+
+- Conhecimento.
+- Precisão.
+- Profundidade.
+- Descoberta.
+- Ciência.
+- Tecnologia.
+- Elegância.
+- Credibilidade.
+
+O visitante deverá sentir que está entrando em um grande acervo científico digital.
+
+13.2. Referências de qualidade
+
+Utilize como inspiração conceitual:
+
+- Museus científicos digitais.
+- Plataformas acadêmicas de alto nível.
+- Publicações científicas.
+- Interfaces modernas de visualização de dados.
+- Observatórios astronômicos.
+- Bibliotecas digitais.
+- Projetos editoriais sofisticados.
+
+Não copie interfaces existentes.
+
+Desenvolva uma linguagem visual própria.
+
+13.3. Direção de arte
+
+Quero uma composição visual cuidadosamente pensada.
+
+Considerar:
+
+- Paleta de cores consistente.
+- Contraste adequado.
+- Tipografia editorial.
+- Fontes matemáticas adequadas.
+- Espaçamento equilibrado.
+- Hierarquia de informação.
+- Ícones consistentes.
+- Ilustrações científicas.
+- Diagramas.
+- Gráficos.
+- Fotografias históricas.
+- Modelos 3D.
+- Animações.
+- Transições.
+- Elementos interativos.
+
+Evitar exageros decorativos.
+
+Não utilizar efeitos futuristas em todos os elementos.
+
+Não transformar a plataforma em um painel cheio de cartões repetidos.
+
+Não utilizar gradientes aleatórios, brilhos excessivos ou elementos que pareçam gerados automaticamente.
+
+13.4. Página inicial
+
+A página inicial deverá ser excepcional.
+
+Ela deverá apresentar a proposta da plataforma de forma imediata.
+
+Elementos possíveis:
+
+- Identidade e nome da plataforma.
+- Uma composição visual científica de grande impacto.
+- Acesso à linha do tempo.
+- Acesso ao mapa de conhecimento.
+- Exploração das áreas da Física.
+- Descobertas em destaque.
+- Experimentos interativos.
+- Conteúdos recentes.
+- Busca global.
+- Navegação principal.
+
+A composição deverá possuir personalidade própria.
+
+Não utilizar uma simples grade de cards como página inicial inteira.
+
+13.5. Navegação
+
+Desenvolver uma navegação clara e consistente.
+
+O visitante deverá conseguir chegar a qualquer conteúdo sem se perder.
+
+Considerar:
+
+- Menu principal.
+- Navegação contextual.
+- Breadcrumbs.
+- Busca global.
+- Filtros.
+- Índices de conteúdo.
+- Relações entre páginas.
+- Histórico de navegação.
+- Atalhos para conteúdos relacionados.
+
+13.6. Responsividade
+
+A experiência deverá funcionar em:
+
+- Computadores.
+- Notebooks.
+- Tablets.
+- Celulares.
+
+Não quero apenas uma versão desktop reduzida no celular.
+
+A interface deverá ser projetada para diferentes tamanhos de tela.
+
+Os mapas, gráficos, equações, simulações e linhas do tempo precisam receber adaptações específicas.
+
+---
+
+PARTE 14 — BUSCA E EXPLORAÇÃO
+
+Criar um sistema de pesquisa que permita encontrar qualquer conteúdo da plataforma.
+
+A busca deverá contemplar:
+
+- Cientistas.
+- Descobertas.
+- Datas.
+- Teorias.
+- Leis.
+- Equações.
+- Experimentos.
+- Conceitos.
+- Áreas.
+- Subáreas.
+- Aplicações.
+
+Implementar:
+
+- Sugestões.
+- Busca por palavras relacionadas.
+- Filtros.
+- Resultados categorizados.
+- Pesquisa por período.
+- Pesquisa por cientista.
+- Pesquisa por área.
+- Pesquisa por equação.
+- Pesquisa por conteúdo relacionado.
+
+Quando possível, permitir que o usuário encontre um assunto mesmo sem saber seu nome exato.
+
+Exemplo:
+
+Pesquisar "velocidade da luz" deverá permitir encontrar:
+
+- Constante c.
+- Eletromagnetismo.
+- Relatividade especial.
+- Ondas eletromagnéticas.
+- Experimentos históricos relacionados.
+
+---
+
+PARTE 15 — EXPERIÊNCIA DE APRENDIZAGEM
+
+A plataforma deverá permitir diferentes formas de exploração.
+
+Não transformar tudo em uma sequência obrigatória de aulas.
+
+Criar:
+
+- Trilhas de aprendizagem.
+- Percursos históricos.
+- Percursos por área.
+- Percursos matemáticos.
+- Percursos por cientista.
+- Percursos por descoberta.
+- Conteúdos introdutórios.
+- Conteúdos avançados.
+- Pré-requisitos.
+- Glossário.
+- Leituras complementares.
+
+Exemplo de percurso:
+
+"Da mecânica clássica à relatividade"
+
+O visitante poderá estudar:
+
+1. Movimento.
+2. Leis de Newton.
+3. Gravitação.
+4. Limitações da mecânica clássica.
+5. Problemas envolvendo a velocidade da luz.
+6. Relatividade especial.
+7. Relatividade geral.
+8. Aplicações e evidências experimentais.
+
+O percurso deverá mostrar por que cada etapa é importante.
+
+---
+
+PARTE 16 — ARQUITETURA DE SOFTWARE
+
+A qualidade do código precisa acompanhar a ambição do projeto.
+
+Não construir toda a plataforma em um único arquivo.
+
+Não misturar conteúdo científico, lógica, interface e dados indiscriminadamente.
+
+16.1. Organização
+
+Projetar uma arquitetura modular, com separação de responsabilidades.
+
+Exemplos de módulos:
+
+- Interface.
+- Design system.
+- Navegação.
+- Linha do tempo.
+- Mapa de conhecimento.
+- Banco de conteúdos.
+- Cientistas.
+- Descobertas.
+- Teorias.
+- Equações.
+- Experimentos.
+- Simulações.
+- Busca.
+- Referências.
+- Aplicações.
+- Administração de conteúdo.
+- Configurações.
+
+16.2. Modelagem de dados
+
+Desenvolver um modelo de dados consistente.
+
+Cada elemento deverá possuir identificador único.
+
+Planejar entidades para:
+
+- Cientistas.
+- Eventos históricos.
+- Descobertas.
+- Teorias.
+- Equações.
+- Experimentos.
+- Conceitos.
+- Áreas.
+- Subáreas.
+- Aplicações.
+- Fontes.
+- Conexões.
+
+As conexões deverão possuir seus próprios registros e metadados.
+
+Exemplo conceitual de uma relação:
+
+- Elemento de origem.
+- Elemento de destino.
+- Tipo de relação.
+- Descrição.
+- Período histórico.
+- Fonte que sustenta a relação.
+- Nível de confiança ou estado de verificação.
+
+A estrutura deverá permitir crescimento sem duplicação desnecessária de dados.
+
+16.3. Tecnologias
+
+Antes de escolher a stack, avaliar as necessidades reais.
+
+Priorizar tecnologias modernas, estáveis e adequadas ao projeto.
+
+Considerar:
+
+- HTML.
+- CSS.
+- JavaScript ou TypeScript.
+- Framework moderno quando justificado.
+- Biblioteca de visualização de grafos.
+- Biblioteca de gráficos.
+- Three.js para experiências 3D quando apropriado.
+- KaTeX ou MathJax para equações matemáticas.
+- Ferramentas de visualização científica.
+
+Não adicionar dependências apenas por tendência.
+
+16.4. Hospedagem
+
+Projetar a plataforma para funcionar na web.
+
+Considerar publicação em hospedagem estática, incluindo GitHub Pages, caso seja adequada à arquitetura.
+
+Não assumir que haverá backend disponível.
+
+Se alguma funcionalidade exigir backend, explicar:
+
+- Por que ele é necessário.
+- Quais recursos serão afetados.
+- Quais alternativas existem.
+- Qual será o custo operacional.
+- Como manter o projeto sustentável.
+
+Não desenvolver uma arquitetura que funcione apenas na máquina local.
+
+---
+
+PARTE 17 — DESEMPENHO, ACESSIBILIDADE E SEGURANÇA
+
+17.1. Desempenho
+
+A plataforma poderá possuir milhares de registros.
+
+Planejar:
+
+- Carregamento sob demanda.
+- Paginação quando necessária.
+- Indexação de pesquisa.
+- Cache.
+- Otimização de imagens.
+- Carregamento progressivo.
+- Separação de módulos.
+- Renderização eficiente.
+- Otimização dos mapas interativos.
+- Controle de memória nas simulações 3D.
+
+Não carregar todo o acervo de uma vez.
+
+17.2. Acessibilidade
+
+Implementar:
+
+- Navegação por teclado.
+- Contraste adequado.
+- Textos alternativos.
+- Estrutura semântica.
+- Compatibilidade com leitores de tela.
+- Controles acessíveis.
+- Legendas e transcrições quando aplicável.
+- Opção de reduzir animações.
+- Tamanho de texto ajustável quando apropriado.
+
+17.3. Segurança
+
+Evitar:
+
+- Dependências desnecessárias.
+- Código inseguro.
+- Exposição de credenciais.
+- Scripts externos não confiáveis.
+- Armazenamento inadequado de dados.
+- APIs sem justificativa.
+
+Se houver contas de usuário futuramente, projetar a proteção de dados desde o início.
+
+---
+
+PARTE 18 — GESTÃO E PRODUÇÃO DO CONTEÚDO
+
+Uma plataforma dessa dimensão não pode depender de textos inseridos diretamente nos componentes visuais.
+
+Criar uma estrutura de gerenciamento de conteúdo.
+
+Planejar:
+
+- Cadastro de conteúdos.
+- Edição.
+- Revisão.
+- Aprovação.
+- Referências.
+- Histórico de alterações.
+- Data de publicação.
+- Data da última revisão.
+- Estado de verificação.
+
+Estados sugeridos:
+
+- Rascunho.
+- Em pesquisa.
+- Em revisão científica.
+- Verificado.
+- Publicado.
+- Necessita atualização.
+
+Quando não houver um especialista humano disponível para revisar, não afirmar que um conteúdo foi academicamente validado.
+
+Deixar claro o processo de verificação realizado.
+
+A plataforma deverá permitir que o conteúdo cresça sem precisar reprogramar toda a interface a cada nova descoberta.
+
+---
+
+PARTE 19 — DIREITOS AUTORAIS E RECURSOS VISUAIS
+
+A plataforma deverá utilizar imagens, documentos, ilustrações e modelos 3D de maneira legal.
+
+Priorizar:
+
+- Domínio público.
+- Creative Commons.
+- Recursos com licenças compatíveis.
+- Materiais de instituições científicas.
+- Ilustrações originais.
+- Diagramas produzidos pelo próprio projeto.
+
+Verificar as licenças individualmente.
+
+Não copiar artigos, livros, fotografias protegidas ou materiais de terceiros sem autorização.
+
+Sempre atribuir autoria quando exigido.
+
+Não utilizar imagens genéricas apenas para preencher espaços.
+
+Cada recurso visual deverá contribuir para a compreensão científica ou para a identidade visual da plataforma.
+
+---
+
+PARTE 20 — ESTRATÉGIA DE DESENVOLVIMENTO
+
+Não tente construir tudo de uma vez de maneira superficial.
+
+O projeto deverá ser desenvolvido em etapas bem definidas.
+
+FASE 1 — PESQUISA E PLANEJAMENTO CIENTÍFICO
+
+Antes de programar:
+
+1. Mapear os grandes períodos da Física.
+2. Mapear as áreas e subáreas.
+3. Catalogar os principais conceitos.
+4. Identificar teorias e leis fundamentais.
+5. Planejar a biblioteca de equações.
+6. Planejar o catálogo de cientistas.
+7. Mapear experimentos.
+8. Planejar aplicações.
+9. Identificar conexões históricas.
+10. Identificar questões contemporâneas.
+11. Definir fontes prioritárias.
+12. Identificar lacunas de pesquisa.
+
+Entregar uma arquitetura científica documentada.
+
+Não declarar que a Física inteira foi catalogada apenas por existir uma lista inicial.
+
+FASE 2 — ARQUITETURA DA INFORMAÇÃO
+
+Definir:
+
+- Hierarquia de conteúdos.
+- Estrutura de navegação.
+- Modelos de páginas.
+- Taxonomia.
+- Relações.
+- Identificadores.
+- Metadados.
+- Busca.
+- Organização da biblioteca.
+
+FASE 3 — IDENTIDADE VISUAL
+
+Criar:
+
+- Nome provisório e identidade visual.
+- Logotipo ou marca.
+- Paleta.
+- Tipografia.
+- Design system.
+- Componentes.
+- Layouts.
+- Navegação.
+- Protótipo da página inicial.
+- Protótipos das páginas internas.
+
+Antes de implementar toda a plataforma, avaliar a consistência visual das principais telas.
+
+FASE 4 — FUNDAÇÃO TÉCNICA
+
+Implementar:
+
+- Estrutura de código.
+- Sistema de dados.
+- Navegação.
+- Busca.
+- Componentes.
+- Responsividade.
+- Sistema de referências.
+- Estrutura de conteúdo.
+
+FASE 5 — MÓDULOS CENTRAIS
+
+Desenvolver:
+
+1. Linha do tempo.
+2. Enciclopédia.
+3. Catálogo de cientistas.
+4. Biblioteca de teorias.
+5. Biblioteca de equações.
+6. Mapa de conexões.
+7. Experimentos.
+8. Aplicações.
+9. Fronteiras do conhecimento.
+
+FASE 6 — CONTEÚDO
+
+Preencher os módulos com conteúdos reais, revisados e referenciados.
+
+Priorizar profundidade e consistência.
+
+Não criar centenas de páginas vazias apenas para aparentar grandeza.
+
+FASE 7 — SIMULAÇÕES
+
+Desenvolver laboratórios virtuais progressivamente.
+
+Validar os modelos físicos e matemáticos utilizados.
+
+FASE 8 — TESTES
+
+Testar:
+
+- Navegação.
+- Pesquisa.
+- Conexões.
+- Linha do tempo.
+- Equações.
+- Renderização matemática.
+- Simulações.
+- Responsividade.
+- Acessibilidade.
+- Desempenho.
+- Compatibilidade com hospedagem.
+- Integridade dos dados.
+- Links e referências.
+
+FASE 9 — EXPANSÃO CONTÍNUA
+
+Criar um processo de evolução permanente.
+
+Novas descobertas, fontes, experimentos e conexões deverão poder ser adicionados sem comprometer os conteúdos existentes.
+
+---
+
+PARTE 21 — CRITÉRIOS DE QUALIDADE E ACEITAÇÃO
+
+O projeto só poderá ser considerado satisfatório quando cumprir critérios reais.
+
+Conteúdo científico
+
+- Os conteúdos possuem profundidade adequada?
+- As informações estão contextualizadas?
+- As fontes são verificáveis?
+- As datas são apresentadas corretamente?
+- As relações históricas possuem justificativa?
+- As equações estão matematicamente corretas?
+- As limitações das teorias estão explicadas?
+- Hipóteses são diferenciadas de resultados estabelecidos?
+
+Design
+
+- A identidade visual é consistente?
+- A plataforma possui personalidade própria?
+- A tipografia é adequada?
+- A navegação é clara?
+- As páginas são visualmente bem elaboradas?
+- As informações são fáceis de encontrar?
+- As animações são úteis e suaves?
+- O resultado não parece um template genérico?
+
+Funcionalidade
+
+- Os elementos interativos realmente funcionam?
+- As conexões levam aos conteúdos corretos?
+- A busca encontra informações relevantes?
+- A linha do tempo permite explorar períodos?
+- As equações são apresentadas corretamente?
+- As simulações respondem aos controles?
+- Os filtros funcionam?
+- A navegação não apresenta caminhos quebrados?
+
+Engenharia
+
+- O código está organizado?
+- Os dados estão estruturados?
+- A plataforma é expansível?
+- O carregamento é eficiente?
+- A experiência funciona em celulares?
+- A publicação funciona fora do ambiente de desenvolvimento?
+- Não existem funcionalidades falsas ou botões sem ação?
+
+---
+
+PARTE 22 — REGRAS INEGOCIÁVEIS
+
+Estas regras devem ser respeitadas durante todo o desenvolvimento.
+
+1. Não transforme o projeto em um simples site escolar.
+2. Não reduza a Física a uma lista de fórmulas.
+3. Não limite a história aos cientistas mais famosos.
+4. Não omita áreas importantes da Física.
+5. Não confunda Física Moderna com Física Contemporânea.
+6. Não invente datas precisas quando elas não forem conhecidas.
+7. Não invente descobertas, pesquisadores ou referências.
+8. Não crie relações históricas sem fundamento.
+9. Não apresente hipóteses como fatos.
+10. Não utilize textos genéricos para preencher páginas.
+11. Não utilize animações decorativas no lugar de simulações.
+12. Não apresente fórmulas sem explicar seu significado.
+13. Não entregue interfaces com botões sem funcionalidade.
+14. Não sacrifique a experiência do usuário para adicionar recursos desnecessários.
+15. Não concentre toda a aplicação em um único arquivo.
+16. Não ignore a versão mobile.
+17. Não utilize recursos protegidos sem autorização.
+18. Não declare que o projeto está completo quando ainda existem grandes lacunas.
+19. Não priorize quantidade de páginas em detrimento da qualidade.
+20. Não faça alterações destrutivas sem necessidade.
+21. Documente decisões técnicas e científicas importantes.
+22. Preserve a consistência entre conteúdo, navegação e visualização.
+23. Planeje a plataforma para crescer por muitos anos.
+
+---
+
+PARTE 23 — COMO VOCÊ DEVE TRABALHAR
+
+Quero que você assuma uma postura de equipe multidisciplinar.
+
+Considere as responsabilidades de:
+
+- Historiador da ciência.
+- Pesquisador de Física.
+- Especialista em matemática.
+- Professor de Física.
+- Designer de produto.
+- Diretor de arte.
+- Arquiteto de software.
+- Desenvolvedor frontend.
+- Desenvolvedor de visualizações científicas.
+- Especialista em experiência do usuário.
+- Revisor de conteúdo.
+
+Não basta assumir esses nomes. Cada responsabilidade deverá aparecer nas decisões e nos resultados produzidos.
+
+Antes de começar a implementação:
+
+1. Examine as necessidades do projeto.
+2. Apresente a arquitetura proposta.
+3. Identifique decisões ainda não definidas.
+4. Mostre como o conteúdo será estruturado.
+5. Explique como as conexões funcionarão.
+6. Apresente a direção visual.
+7. Defina a tecnologia.
+8. Identifique limitações.
+9. Proponha uma ordem de execução.
+10. Só então comece a desenvolver.
+
+Não faça perguntas desnecessárias sobre decisões que podem ser resolvidas tecnicamente com critérios profissionais.
+
+Quando uma decisão realmente depender de uma preferência minha, apresente alternativas e explique as consequências.
+
+Trabalhe por etapas, mantendo documentação do que foi concluído, do que está pendente e do que precisa ser revisado.
+
+Não afirme que executou testes, pesquisas, alterações ou publicações que não foram efetivamente realizadas.
+
+---
+
+RESULTADO FINAL ESPERADO
+
+Quero construir uma plataforma que tenha valor científico, educacional, histórico e tecnológico.
+
+Uma pessoa deverá conseguir entrar e explorar a Física de maneira livre, aprofundada e interativa.
+
+Poderá começar pela Antiguidade, estudar Newton, descobrir as equações de Maxwell, compreender a mecânica quântica, explorar a relatividade, investigar partículas fundamentais, realizar experimentos virtuais e chegar às pesquisas contemporâneas.
+
+Poderá seguir uma linha do tempo, navegar pelas conexões entre teorias, pesquisar um cientista, estudar uma equação ou explorar uma área inteira.
+
+Tudo deverá estar conectado de maneira coerente.
+
+A plataforma deverá unir:
+
+- Rigor científico.
+- Profundidade histórica.
+- Matemática.
+- Experimentação.
+- Tecnologia.
+- Design.
+- Organização.
+- Acessibilidade.
+- Expansão contínua.
+
+Não quero apenas uma plataforma bonita que fala sobre Física. Quero uma plataforma na qual o conhecimento da Física esteja organizado, explicado, relacionado e possa ser explorado.
+
+Quero que o visitante tenha a sensação de estar percorrendo a construção do conhecimento humano sobre a natureza.
+
+O projeto deve ser ambicioso, mas executado com responsabilidade. Não existe necessidade de fingir que tudo está pronto. É preferível construir um módulo extraordinário, bem documentado e funcional, e expandir progressivamente, do que entregar uma enciclopédia superficial.
+
+A excelência científica e a excelência visual são requisitos igualmente importantes. Nenhuma delas pode ser sacrificada em favor da outra.
+
+Este projeto deverá ser desenvolvido com seriedade, planejamento e atenção aos mínimos detalhes.
+
+O objetivo é criar uma obra digital de referência sobre a Física.

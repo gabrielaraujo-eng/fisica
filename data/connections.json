@@ -1,0 +1,50 @@
+[
+  {
+    "description": "A observação publicada por Oersted abriu uma linha de investigação sobre a relação entre corrente elétrica e magnetismo.",
+    "fromId": "scientist-oersted",
+    "id": "connection-oersted-to-ampere",
+    "relationType": "experimental_development",
+    "sourceIds": [
+      "src-aps-oersted-1820"
+    ],
+    "toId": "electromagnetism",
+    "verificationStatus": "em_pesquisa"
+  },
+  {
+    "description": "Os experimentos de indução de Faraday fundamentam o conteúdo que será formalizado na lei de indução, após revisão matemática.",
+    "fromId": "scientist-faraday",
+    "id": "connection-faraday-to-induction",
+    "relationType": "experimental_foundation",
+    "sourceIds": [
+      "src-aps-faraday-1821-1831",
+      "src-faraday-researches-1914"
+    ],
+    "toId": "equation-faraday-induction-candidate",
+    "verificationStatus": "em_pesquisa"
+  },
+  {
+    "description": "A tradição de linhas de força e campo associada a Faraday é apresentada por fontes institucionais como parte do contexto que Maxwell traduziu em uma teoria matemática.",
+    "fromId": "scientist-faraday",
+    "id": "connection-faraday-to-maxwell",
+    "notes": "A natureza e o grau da influência deverão ser refinados com historiografia especializada.",
+    "relationType": "theoretical_influence",
+    "sourceIds": [
+      "src-iop-maxwell-equations",
+      "src-cern-faraday-maxwell"
+    ],
+    "toId": "scientist-maxwell",
+    "verificationStatus": "em_pesquisa"
+  },
+  {
+    "description": "As pesquisas de Hertz são relacionadas às previsões de ondas eletromagnéticas da teoria de Maxwell.",
+    "fromId": "scientist-maxwell",
+    "id": "connection-maxwell-to-hertz",
+    "relationType": "theoretical_prediction_and_experimental_test",
+    "sourceIds": [
+      "src-hertz-electric-waves-1893",
+      "src-iop-maxwell-equations"
+    ],
+    "toId": "scientist-hertz",
+    "verificationStatus": "em_pesquisa"
+  }
+]

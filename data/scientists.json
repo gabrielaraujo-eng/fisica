@@ -1,0 +1,59 @@
+[
+  {
+    "birth": "1777-08",
+    "contributionSummary": "Associado à demonstração publicada em 1820 de uma relação entre corrente elétrica e comportamento magnético de uma bússola.",
+    "death": "1851",
+    "id": "scientist-oersted",
+    "name": "Hans Christian Ørsted",
+    "notes": "Biografia detalhada, obra original e contexto intelectual ainda precisam de fontes adicionais.",
+    "sourceIds": [
+      "src-aps-oersted-1820"
+    ],
+    "status": "em_pesquisa",
+    "type": "Scientist"
+  },
+  {
+    "birth": "1791-09-22",
+    "contributionSummary": "Pesquisador experimental associado à rotação eletromagnética, à indução eletromagnética, às linhas de força e a estudos sobre a relação entre magnetismo e luz.",
+    "death": "1867-08-25",
+    "id": "scientist-faraday",
+    "name": "Michael Faraday",
+    "notes": "As contribuições devem ser separadas por tipo: experimento, interpretação, conceito e influência posterior.",
+    "sourceIds": [
+      "src-aps-faraday-1821-1831",
+      "src-faraday-researches-1914",
+      "src-cern-faraday-maxwell"
+    ],
+    "status": "em_pesquisa",
+    "type": "Scientist"
+  },
+  {
+    "birth": "1831",
+    "contributionSummary": "Físico e matemático associado à formulação teórica que unificou eletricidade, magnetismo e óptica em uma teoria de campos eletromagnéticos.",
+    "death": "1879",
+    "id": "scientist-maxwell",
+    "name": "James Clerk Maxwell",
+    "notes": "A relação entre a formulação histórica de Maxwell e a forma vetorial moderna exige revisão matemática específica.",
+    "sourceIds": [
+      "src-maxwell-treatise-1873",
+      "src-iop-maxwell-equations",
+      "src-cern-faraday-maxwell"
+    ],
+    "status": "em_pesquisa",
+    "type": "Scientist"
+  },
+  {
+    "birth": "1857",
+    "contributionSummary": "Pesquisador associado às experiências que demonstraram fenômenos de ondas elétricas compatíveis com as previsões da teoria eletromagnética.",
+    "death": "1894",
+    "id": "scientist-hertz",
+    "name": "Heinrich Rudolf Hertz",
+    "notes": "A página deverá distinguir os trabalhos experimentais de Hertz das edições e traduções consultadas.",
+    "sourceIds": [
+      "src-hertz-electric-waves-1893",
+      "src-iop-maxwell-equations"
+    ],
+    "status": "em_pesquisa",
+    "type": "Scientist"
+  }
+]

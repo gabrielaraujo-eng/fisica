@@ -1,0 +1,35 @@
+[
+  {
+    "historicalEventId": "event-oersted-current-compass-1820",
+    "id": "experiment-oersted-compass",
+    "notes": "A simulação deverá distinguir o arranjo histórico de um modelo computacional educativo.",
+    "principle": "Uma corrente elétrica produz efeitos magnéticos observáveis em uma bússola próxima.",
+    "researcherIds": [
+      "scientist-oersted"
+    ],
+    "simulationPlan": "Visualizar fio, bússola, sentido da corrente e deflexão com controle reversível de corrente.",
+    "sourceIds": [
+      "src-aps-oersted-1820"
+    ],
+    "status": "especificacao_pendente",
+    "title": "Deflexão de uma bússola próxima a uma corrente",
+    "type": "Experiment"
+  },
+  {
+    "historicalEventId": "event-faraday-induction-1831",
+    "id": "experiment-faraday-induction-ring",
+    "notes": "O modelo numérico, as aproximações e os limites deverão ser definidos antes da implementação.",
+    "principle": "Uma variação da corrente em uma bobina pode produzir uma resposta transitória em um circuito próximo por indução eletromagnética.",
+    "researcherIds": [
+      "scientist-faraday"
+    ],
+    "simulationPlan": "Controlar a variação temporal da corrente primária e exibir a resposta induzida no circuito secundário.",
+    "sourceIds": [
+      "src-aps-faraday-1821-1831",
+      "src-faraday-researches-1914"
+    ],
+    "status": "especificacao_pendente",
+    "title": "Indução em anel de ferro com duas bobinas",
+    "type": "Experiment"
+  }
+]

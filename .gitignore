@@ -1,0 +1,14 @@
+# Ambiente local
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Saídas temporárias
+coverage/
+dist/
+.tmp/
